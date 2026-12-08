@@ -1,0 +1,9 @@
+{
+  "type": "forge:add_features",
+  "biomes": [
+    "gamma:andesite_crags",
+    "minecraft:ocean"
+  ],
+  "features": "sweety_garden:wood_sorrel_patchs",
+  "step": "vegetal_decoration"
+}

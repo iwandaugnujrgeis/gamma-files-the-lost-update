@@ -1,0 +1,80 @@
+{
+  "carvers": {},
+  "creature_spawn_probability": 0.07,
+  "downfall": 0.6,
+  "effects": {
+    "fog_color": 0,
+    "foliage_color": 5242667,
+    "grass_color": 11272039,
+    "sky_color": 0,
+    "water_color": 4610815,
+    "water_fog_color": 329011
+  },
+  "features": [
+    [
+      "coraline_systems:excavation_site"
+    ],
+    [],
+    [],
+    [
+      "gamma:silver_nugget_ore_dark_desert",
+      "gamma:quartz_ore_nether"
+    ],
+    [],
+    [],
+    [],
+    []
+  ],
+  "has_precipitation": false,
+  "spawn_costs": {
+    "rediscovered:zombie_pigman": {
+      "charge": 0.5,
+      "energy_budget": 0.12
+    },
+    "minecraft:ghast": {
+      "charge": 0.5,
+      "energy_budget": 0.12
+    },
+    "minecraft:skeleton": {
+      "charge": 0.5,
+      "energy_budget": 0.12
+    }
+  },
+  "spawners": {
+    "ambient": [
+      {
+        "type": "minecraft:bat",
+        "maxCount": 3,
+        "minCount": 1,
+        "weight": 10
+      }
+    ],
+    "axolotls": [],
+    "creature": [],
+    "misc": [],
+    "monster": [
+      {
+        "type": "minecraft:ghast",
+        "maxCount": 3,
+        "minCount": 1,
+        "weight": 120
+      },
+      {
+        "type": "minecraft:skeleton",
+        "maxCount": 3,
+        "minCount": 1,
+        "weight": 15
+      },
+      {
+        "type": "rediscovered:zombie_pigman",
+        "maxCount": 3,
+        "minCount": 1,
+        "weight": 50
+      }
+    ],
+    "underground_water_creature": [],
+    "water_ambient": [],
+    "water_creature": []
+  },
+  "temperature": 0.6
+}
