@@ -1,6 +1,7 @@
 {
   "carvers": {},
   "downfall": 0.5,
+  "temperature": 0.5,
   "effects": {
     "fog_color": 8766719,
     "mood_sound": {
@@ -41,6 +42,5 @@
     "underground_water_creature": [],
     "water_ambient": [],
     "water_creature": []
-  },
-  "temperature": 0.5
+  }
 }

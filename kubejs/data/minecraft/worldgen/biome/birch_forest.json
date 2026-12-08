@@ -28,7 +28,7 @@
       "minecraft:lake_lava_underground",
       "minecraft:lake_lava_surface"
     ],
-[],
+    [],
     [
       "minecraft:monster_room",
       "minecraft:monster_room_deep"
@@ -73,12 +73,9 @@
     ],
     [
       "minecraft:glow_lichen",
-      // "minecraft:forest_flowers",
       "minecraft:flower_forest_flowers",
-      // "sweety_garden:wood_anemone_patchs",
       "minecraft:trees_birch",
       "minecraft:flower_flower_forest",
-      // "minecraft:flower_default",
       "minecraft:patch_grass_normal",
       "minecraft:brown_mushroom_normal",
       "minecraft:red_mushroom_normal",

@@ -6,10 +6,11 @@
     ]
   },
   "downfall": 1.0,
+  "temperature": 0.6,
   "effects": {
     "fog_color": 8766719,
     "foliage_color": 6398280,
-    "grass_color": 8506981, // Cool color: 11272039 
+    "grass_color": 8506981,
     "sky_color": 8044543,
     "water_color": 4610815,
     "water_fog_color": 329011
@@ -163,6 +164,5 @@
     "underground_water_creature": [],
     "water_ambient": [],
     "water_creature": []
-  },
-  "temperature": 0.6
+  }
 }
