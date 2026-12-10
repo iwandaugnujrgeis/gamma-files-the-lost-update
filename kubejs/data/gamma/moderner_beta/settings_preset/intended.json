@@ -233,19 +233,73 @@
           }
         },
         {
-          "type": "moderner_beta:random_biome",
+          "type": "moderner_beta:weighted_pool",
           "id": "biome_pool_common",
           "seed": 200,
-          "biomes": [
-            "minecraft:forest",
-            "minecraft:dark_forest",
-            "gamma:old_woods",
-            "minecraft:birch_forest",
-            "minecraft:old_growth_birch_forest",
-            "minecraft:swamp",
-            "minecraft:taiga",
-            "minecraft:plains",
-            "gamma:radiant_forest"
+          "targets": [
+            {
+              "weight": 194,
+              "data": {
+                "type": "biome",
+                "value": "minecraft:forest"
+              }
+            },
+            {
+              "weight": 157,
+              "data": {
+                "type": "biome",
+                "value": "minecraft:dark_forest"
+              }
+            },
+            {
+              "weight": 157,
+              "data": {
+                "type": "biome",
+                "value": "gamma:old_woods"
+              }
+            },
+            {
+              "weight": 157,
+              "data": {
+                "type": "biome",
+                "value": "minecraft:birch_forest"
+              }
+            },
+            {
+              "weight": 157,
+              "data": {
+                "type": "biome",
+                "value": "minecraft:old_growth_birch_forest"
+              }
+            },
+            {
+              "weight": 157,
+              "data": {
+                "type": "biome",
+                "value": "minecraft:swamp"
+              }
+            },
+            {
+              "weight": 157,
+              "data": {
+                "type": "biome",
+                "value": "minecraft:taiga"
+              }
+            },
+            {
+              "weight": 157,
+              "data": {
+                "type": "biome",
+                "value": "minecraft:plains"
+              }
+            },
+            {
+              "weight": 157,
+              "data": {
+                "type": "biome",
+                "value": "gamma:radiant_forest"
+              }
+            }
           ]
         },
         {
