@@ -203,10 +203,6 @@ craftingTable.addShapedMeta("boat", <item:minecraft:oak_boat>, [
   [<tag:items:minecraft:planks>, <item:minecraft:air>, <tag:items:minecraft:planks>], 
   [<tag:items:minecraft:planks>, <tag:items:minecraft:planks>, <tag:items:minecraft:planks>]], "", <constant:minecraft:recipe/category/crafting:equipment>);
 
-craftingTable.addShapedMeta("obsidian_boat", <item:coraline_systems:obsidian_boat>, [ 
-  [<item:minecraft:obsidian>, <item:minecraft:air>, <item:minecraft:obsidian>], 
-  [<item:minecraft:obsidian>, <item:minecraft:obsidian>, <item:minecraft:obsidian>]], "", <constant:minecraft:recipe/category/crafting:equipment>);
-
 craftingTable.remove(<item:minecraft:flower_pot>);
 craftingTable.addShapedMeta("flower_pot", <item:minecraft:flower_pot> * 3, [
   [<item:minecraft:brick>, <item:minecraft:air>, <item:minecraft:brick>], 

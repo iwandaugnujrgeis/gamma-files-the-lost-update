@@ -42,7 +42,7 @@ ao:true
 prioritizeChunkUpdates:0
 biomeBlendRadius:4
 renderClouds:"true"
-resourcePacks:["file/Serified Font v1.1 f1-34.zip"]
+resourcePacks:["coraline_systems:core_pack"]
 incompatibleResourcePacks:[]
 lastServer:rengretadal.minecraft.surf
 lang:en_us
@@ -53,7 +53,7 @@ chatLineSpacing:0.0
 textBackgroundOpacity:0.3054118984741785
 backgroundForChatOnly:true
 hideServerAddress:false
-advancedItemTooltips:false
+advancedItemTooltips:true
 pauseOnLostFocus:true
 overrideWidth:0
 overrideHeight:0
@@ -63,7 +63,7 @@ chatHeightUnfocused:0.4375
 chatScale:1.0
 chatWidth:0.7513112529342725
 notificationDisplayTime:1.0
-mipmapLevels:4
+mipmapLevels:0
 useNativeTransport:true
 mainHand:"right"
 attackIndicator:0
@@ -118,7 +118,7 @@ key_key.hotbar.9:key.keyboard.9
 key_key.picturemode.open:key.keyboard.m
 key_key.coraline_systems.toggle_recipe_book:key.keyboard.r
 soundCategory_master:1.0
-soundCategory_music:1.0
+soundCategory_music:0.0
 soundCategory_record:1.0
 soundCategory_weather:0.8047645246478874
 soundCategory_block:0.707394366197183
@@ -135,7 +135,4 @@ modelPart_left_pants_leg:true
 modelPart_right_pants_leg:true
 modelPart_hat:true
 coralineMusicFrequency:0
-key_key.entityculling.toggle:key.keyboard.unknown
-key_key.loadToolbarActivator:key.keyboard.x
-key_key.spectatorOutlines:key.keyboard.unknown
-key_key.saveToolbarActivator:key.keyboard.c
+coralineFadeEffects:0

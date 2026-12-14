@@ -234,7 +234,7 @@
         },
         {
           "type": "moderner_beta:weighted_pool",
-          "id": "biome_pool_common",
+          "id": "biome_pool_base",
           "seed": 200,
           "targets": [
             {
@@ -269,20 +269,6 @@
               "weight": 157,
               "data": {
                 "type": "biome",
-                "value": "minecraft:old_growth_birch_forest"
-              }
-            },
-            {
-              "weight": 157,
-              "data": {
-                "type": "biome",
-                "value": "minecraft:swamp"
-              }
-            },
-            {
-              "weight": 157,
-              "data": {
-                "type": "biome",
                 "value": "minecraft:taiga"
               }
             },
@@ -294,10 +280,31 @@
               }
             },
             {
-              "weight": 157,
+              "weight": 137,
+              "data": {
+                "type": "biome",
+                "value": "minecraft:swamp"
+              }
+            },
+            {
+              "weight": 133,
               "data": {
                 "type": "biome",
                 "value": "gamma:radiant_forest"
+              }
+            },
+            {
+              "weight": 112,
+              "data": {
+                "type": "biome",
+                "value": "minecraft:jungle"
+              }
+            },
+            {
+              "weight": 96,
+              "data": {
+                "type": "biome",
+                "value": "minecraft:snowy_plains"
               }
             }
           ]
@@ -323,66 +330,8 @@
                   }
                 ]
               },
-              "result": "biome_pool_common",
+              "result": "biome_pool_base",
               "type": "layer"
-            }
-          ]
-        },
-        {
-          "type": "moderner_beta:random_biome",
-          "id": "biome_pool_uncommon",
-          "seed": 201,
-          "biomes": [
-            "minecraft:snowy_plains",
-            "minecraft:jungle",
-            "gamma:andesite_crags",
-            "gamma:snow_world"
-          ]
-        },
-        {
-          "type": "moderner_beta:constant_biome",
-          "id": "biome_pool_warm_rare",
-          "seed": 211,
-          "biome": "minecraft:swamp"
-        },
-        {
-          "type": "moderner_beta:weighted_pool",
-          "id": "biome_pool_taiga_rare",
-          "seed": 202,
-          "targets": [
-            {
-              "weight": 1,
-              "data": {
-                "type": "biome",
-                "value": "minecraft:snowy_taiga"
-              }
-            }
-          ]
-        },
-        {
-          "type": "moderner_beta:constant_biome",
-          "id": "biome_pool_forest_rare",
-          "seed": 210,
-          "biome": "minecraft:flower_forest"
-        },
-        {
-          "type": "moderner_beta:weighted_pool",
-          "id": "biome_pool_main",
-          "seed": 203,
-          "targets": [
-            {
-              "weight": 3,
-              "data": {
-                "type": "layer",
-                "value": "biome_pool_common"
-              }
-            },
-            {
-              "weight": 1,
-              "data": {
-                "type": "layer",
-                "value": "biome_pool_uncommon"
-              }
             }
           ]
         },
@@ -394,9 +343,35 @@
           "targets": {
             "minecraft:plains": {
               "type": "layer",
-              "value": "biome_pool_main"
+              "value": "biome_pool_base"
             }
           }
+        },
+        {
+          "type": "moderner_beta:predicate_overlay",
+          "parent": "land",
+          "id": "land",
+          "seed": 301,
+          "targets": [
+            {
+              "predicate": {
+                "condition": "moderner_beta:all_of",
+                "terms": [
+                  {
+                    "condition": "moderner_beta:single_match",
+                    "biome": "minecraft:birch_forest"
+                  },
+                  {
+                    "condition": "moderner_beta:random_chance",
+                    "numerator": 1,
+                    "denominator": 3
+                  }
+                ]
+              },
+              "result": "minecraft:old_growth_birch_forest",
+              "type": "biome"
+            }
+          ]
         },
         {
           "type": "moderner_beta:predicate_overlay",
@@ -419,26 +394,8 @@
                   }
                 ]
               },
-              "result": "biome_pool_taiga_rare",
-              "type": "layer"
-            },
-            {
-              "predicate": {
-                "condition": "moderner_beta:all_of",
-                "terms": [
-                  {
-                    "condition": "moderner_beta:single_match",
-                    "biome": "minecraft:jungle"
-                  },
-                  {
-                    "condition": "moderner_beta:random_chance",
-                    "numerator": 1,
-                    "denominator": 2
-                  }
-                ]
-              },
-              "result": "biome_pool_warm_rare",
-              "type": "layer"
+              "result": "minecraft:snowy_taiga",
+              "type": "biome"
             },
             {
               "predicate": {
@@ -455,8 +412,34 @@
                   }
                 ]
               },
-              "result": "biome_pool_forest_rare",
-              "type": "layer"
+              "result": "minecraft:flower_forest",
+              "type": "biome"
+            }
+          ]
+        },
+        {
+          "type": "moderner_beta:predicate_overlay",
+          "parent": "land",
+          "id": "land",
+          "seed": 302,
+          "targets": [
+            {
+              "predicate": {
+                "condition": "moderner_beta:all_of",
+                "terms": [
+                  {
+                    "condition": "moderner_beta:single_match",
+                    "biome": "minecraft:forest"
+                  },
+                  {
+                    "condition": "moderner_beta:random_chance",
+                    "numerator": 1,
+                    "denominator": 3
+                  }
+                ]
+              },
+              "result": "gamma:snow_world",
+              "type": "biome"
             }
           ]
         },

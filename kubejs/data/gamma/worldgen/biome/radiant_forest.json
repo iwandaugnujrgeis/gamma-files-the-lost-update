@@ -71,8 +71,7 @@
     [],
     [
       "minecraft:spring_water",
-      "minecraft:spring_lava",
-      "gamma:block_patches/coarse_dirt"
+      "minecraft:spring_lava"
     ],
     [
       "minecraft:glow_lichen",
@@ -130,12 +129,6 @@
         "weight": 40,
         "minCount": 1,
         "maxCount": 3
-      },
-      {
-        "type": "minecraft:vex",
-        "maxCount": 3,
-        "minCount": 1,
-        "weight": 10
       },
       {
         "type": "minecraft:enderman",

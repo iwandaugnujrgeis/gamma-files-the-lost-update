@@ -704,8 +704,7 @@
                       "if_true": {
                         "type": "minecraft:biome",
                         "biome_is": [
-                          "gamma:radiant_forest",
-                          "minecraft:jungle"
+                          "gamma:radiant_forest"
                         ]
                       },
                       "then_run": {

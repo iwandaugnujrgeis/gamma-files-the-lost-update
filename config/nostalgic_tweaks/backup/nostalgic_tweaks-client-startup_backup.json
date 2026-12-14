@@ -218,11 +218,11 @@
     "oldOverlayCorner": "TOP_LEFT",
     "oldOverlayOffsetX": 0,
     "oldOverlayOffsetY": 0,
-    "oldOverlayText": "Minecraft: Gamma Files 1.4",
+    "oldOverlayText": "Minecraft: Gamma Files 1.5",
     "enableWindowTitle": false,
     "matchVersionOverlay": false,
     "windowTitleText": "Minecraft %v",
-    "oldDebug": "ALPHA",
+    "oldDebug": "BETA",
     "debugEntityId": false,
     "fpsChart": "DISABLED",
     "showDebugPieChart": false,
@@ -563,7 +563,7 @@
     "cartSafeRiderTurning": false,
     "disableBoatBusyHands": true,
     "oldBoatWaterLift": false,
-    "oldBoatDrops": false,
+    "oldBoatDrops": true,
     "selfBlockDrops": {
       "items": [
         "minecraft:iron_ore",
