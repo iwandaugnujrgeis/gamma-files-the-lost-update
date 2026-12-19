@@ -73,8 +73,7 @@
     [
       "minecraft:glow_lichen",
       "minecraft:trees_swamp",
-      "minecraft:flower_swamp",
-      "sweety_garden:wood_anemone_patchs",
+      "gamma:flowers/flower_swamp",
       "gamma:patch_grass_ferns",
       "minecraft:patch_dead_bush",
       "minecraft:brown_mushroom_swamp",
@@ -189,10 +188,16 @@
         "weight": 4
       },
       {
-        "type": "alexsmobs:triops",
+        "type": "minecraft:cod",
+        "maxCount": 5,
+        "minCount": 1,
+        "weight": 4
+      },
+      {
+        "type": "alexsmobs:catfish",
         "maxCount": 3,
         "minCount": 1,
-        "weight": 3
+        "weight": 2
       }
     ],
     "water_creature": [

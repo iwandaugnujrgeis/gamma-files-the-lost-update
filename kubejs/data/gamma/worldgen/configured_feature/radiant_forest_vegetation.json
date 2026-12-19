@@ -18,6 +18,10 @@
         }
       },
       {
+        "chance": 0.2,
+        "feature": "gamma:normal_bush"
+      },
+      {
         "chance": 0.1,
         "feature": "minecraft:oak_bees_002"
       },
@@ -26,12 +30,8 @@
         "feature": "gamma:mega_radiant_tree_checked"
       },
       {
-        "chance": 0.2,
-        "feature": "gamma:normal_bush"
-      },
-      {
-        "chance": 0.1,
-        "feature": "minecraft:fancy_oak_bees_0002"
+        "chance": 0.06,
+        "feature": "gamma:fancy_oak_selection"
       }
     ]
   }

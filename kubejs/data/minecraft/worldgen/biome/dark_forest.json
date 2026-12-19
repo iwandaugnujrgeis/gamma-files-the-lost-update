@@ -74,13 +74,11 @@
     [
       "minecraft:glow_lichen",
       "minecraft:dark_forest_vegetation",
-      "minecraft:forest_flowers",
-      "sweety_garden:purple_shamrock_patchs",
-      "minecraft:flower_default",
-      "minecraft:patch_grass_normal",
+      "gamma:flowers/flower_dark_forest",
+      "gamma:flowers/flower_dark_forest_tall",
+      "minecraft:patch_grass_jungle",
       "minecraft:patch_sugar_cane",
-      "minecraft:patch_pumpkin",
-      "minecraft:patch_melon"
+      "minecraft:patch_pumpkin"
     ],
     [
       "minecraft:freeze_top_layer"

@@ -73,13 +73,11 @@
     [
       "minecraft:glow_lichen",
       "minecraft:trees_birch_and_oak",
-      "minecraft:flower_default",
       "minecraft:patch_grass_badlands",
       "minecraft:brown_mushroom_normal",
       "minecraft:red_mushroom_normal",
       "minecraft:patch_sugar_cane",
-      "minecraft:patch_pumpkin",
-      "minecraft:patch_melon"
+      "minecraft:patch_pumpkin"
     ],
     [
       "minecraft:freeze_top_layer"

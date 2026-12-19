@@ -687,7 +687,6 @@
           "biomes": [
             "minecraft:forest",
             "minecraft:dark_forest",
-            "gamma:andesite_crags",
             "minecraft:plains",
             "minecraft:birch_forest"
           ],
@@ -725,7 +724,6 @@
           "seed": 200,
           "biomes": [
             "minecraft:forest",
-            "gamma:still_woods",
             "gamma:radiant_forest",
             "minecraft:taiga",
             "minecraft:plains"
@@ -944,10 +942,6 @@
             "minecraft:badlands*plateau": {
               "type": "biome",
               "value": "minecraft:badlands"
-            },
-            "minecraft:birch_forest": {
-              "type": "biome",
-              "value": "gamma:still_woods*hills"
             },
             "minecraft:birch_forest": {
               "type": "biome",
@@ -1208,7 +1202,6 @@
                       "~minecraft:snowy_plains",
                       "~minecraft:taiga",
                       "minecraft:eroded_badlands",
-                      "gamma:still_woods",
                       "gamma:radiant_forest",
                       "~minecraft:plains",
                       "~minecraft:ice_spikes",
@@ -1548,53 +1541,6 @@
                 "condition": "moderner_beta:all_of"
               },
               "result": "minecraft:stony_shore",
-              "type": "biome"
-            },
-            {
-              "predicate": {
-                "terms": [
-                  {
-                    "biomes": [
-                      "minecraft:badlands",
-                      "minecraft:wooded_badlands"
-                    ],
-                    "condition": "moderner_beta:in_set"
-                  },
-                  {
-                    "term": {
-                      "requiredCount": 1,
-                      "diagonal": false,
-                      "neighborPredicate": {
-                        "biomes": [
-                          "minecraft:deep_ocean",
-                          "minecraft:ocean"
-                        ],
-                        "condition": "moderner_beta:in_set"
-                      },
-                      "condition": "moderner_beta:neighbor_match"
-                    },
-                    "condition": "moderner_beta:inverted"
-                  },
-                  {
-                    "requiredCount": 1,
-                    "diagonal": false,
-                    "neighborPredicate": {
-                      "term": {
-                        "biomes": [
-                          "~minecraft:badlands",
-                          "~minecraft:eroded_badlands",
-                          "~minecraft:wooded_badlands"
-                        ],
-                        "condition": "moderner_beta:in_set"
-                      },
-                      "condition": "moderner_beta:inverted"
-                    },
-                    "condition": "moderner_beta:neighbor_match"
-                  }
-                ],
-                "condition": "moderner_beta:all_of"
-              },
-              "result": "gamma:andesite_crags",
               "type": "biome"
             },
             {

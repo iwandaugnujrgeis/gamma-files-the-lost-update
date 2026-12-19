@@ -171,7 +171,6 @@
           "biomes": [
             "minecraft:snowy_plains",
             "minecraft:jungle",
-            "gamma:andesite_crags",
             "gamma:snow_world"
           ]
         },

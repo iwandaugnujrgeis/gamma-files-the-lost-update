@@ -22,7 +22,6 @@
       "minecraft:ore_gravel",
       "minecraft:ore_andesite_upper",
       "minecraft:ore_tuff",
-      "gamma:quartz_ore_nether",
       "minecraft:ore_coal_upper",
       "minecraft:ore_iron_upper",
       "minecraft:ore_iron_middle",
@@ -40,17 +39,14 @@
     ],
     [],
     [
-      "gamma:spring_lava_hell",
-      "minecraft:glowstone_extra",
-      "minecraft:glowstone"
+      "gamma:spring_lava_hell"
     ],
     [
       "minecraft:glow_lichen",
       "gamma:hell_vegetation",
       "minecraft:patch_dead_bush_badlands",
       "gamma:patch_other_mushrooms",
-      "minecraft:patch_pumpkin",
-      "minecraft:patch_melon"
+      "minecraft:patch_pumpkin"
     ],
     [
       "minecraft:freeze_top_layer"

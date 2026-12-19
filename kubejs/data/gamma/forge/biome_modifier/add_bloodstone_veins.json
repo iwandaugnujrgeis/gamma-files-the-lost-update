@@ -1,6 +1,0 @@
-{
-  "type": "forge:add_features",
-  "biomes": "gamma:null",
-  "features": "coraline_systems:bloodstone_vein",
-  "step": "top_layer_modification"
-}

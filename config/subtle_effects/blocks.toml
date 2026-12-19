@@ -5,11 +5,9 @@ redstoneBlockDustDensity = "DEFAULT"
 redstoneDustEmittingBlocks = [
     "minecraft:redstone_block"
 ]
-glowstoneBlockDust = true
+glowstoneBlockDust = false
 glowstoneBlockDustDensity = "MINIMAL"
-glowstoneDustEmittingBlocks = [
-    "minecraft:glowstone"
-]
+glowstoneDustEmittingBlocks = []
 netherOnlyGlowstoneBlockDust = false
 beehivesHaveSleepingZs = true
 torchflowerSmoke = "DEFAULT"
@@ -66,13 +64,13 @@ cakeEatParticles = true
 cakeEatSounds = true
 rainWaterRipples = false
 rainWaterRipplesDensity = 0.0
-underwaterBlockBreakBubbles = true
-decoratedPotsSpawnBubbles = true
-openingBarrelsSpawnsBubbles = true
-openingChestsSpawnsBubbles = true
+underwaterBlockBreakBubbles = false
+decoratedPotsSpawnBubbles = false
+openingBarrelsSpawnsBubbles = false
+openingChestsSpawnsBubbles = false
 chestsOpenRandomlyUnderwater = true
 randomChestOpeningNeedsSoulSand = false
-dispenseItemBubbles = true
+dispenseItemBubbles = false
 rainIncreasesLeavesSpawningParticles = true
 
 [sparks]

@@ -3,6 +3,10 @@
   "config": {
     "decorators": [
       {
+        "type": "minecraft:cocoa",
+        "probability": 0.06
+      },
+      {
         "type": "minecraft:trunk_vine"
       },
       {

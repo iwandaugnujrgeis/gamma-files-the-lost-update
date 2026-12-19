@@ -4,20 +4,16 @@
     "default": "minecraft:oak_bees_0002",
     "features": [
       {
-        "chance": 0.25,
+        "chance": 0.27,
         "feature": "coraline_systems:oak_tree_with_apples_checked"
       },
       {
-        "chance": 0.2,
+        "chance": 0.27,
         "feature": "minecraft:birch_bees_0002"
       },
       {
-        "chance": 0.16,
-        "feature": "coraline_systems:fancy_oak_tree_with_apples_checked"
-      },
-      {
-        "chance": 0.1,
-        "feature": "minecraft:fancy_oak_bees_0002"
+        "chance": 0.15,
+        "feature": "gamma:fancy_oak_selection"
       }
     ]
   }

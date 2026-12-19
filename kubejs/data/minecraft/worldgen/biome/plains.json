@@ -73,17 +73,14 @@
     ],
     [
       "minecraft:glow_lichen",
-      "minecraft:flower_forest_flowers",
-      "minecraft:flower_flower_forest",
+      "gamma:flowers/flower_default",
       "minecraft:patch_tall_grass_2",
       "minecraft:trees_plains",
-      "sweety_garden:hepatica_patchs",
       "minecraft:patch_grass_normal",
       "minecraft:brown_mushroom_normal",
       "minecraft:red_mushroom_normal",
       "minecraft:patch_sugar_cane",
-      "minecraft:patch_pumpkin",
-      "minecraft:patch_melon"
+      "minecraft:patch_pumpkin"
     ],
     [
       "minecraft:freeze_top_layer"
@@ -120,12 +117,6 @@
         "maxCount": 6,
         "minCount": 2,
         "weight": 6
-      },
-      {
-        "type": "minecraft:donkey",
-        "maxCount": 3,
-        "minCount": 1,
-        "weight": 4
       }
     ],
     "misc": [],

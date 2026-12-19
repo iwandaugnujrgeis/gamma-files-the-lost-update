@@ -73,15 +73,14 @@
     ],
     [
       "minecraft:glow_lichen",
-      "minecraft:flower_forest_flowers",
+      "gamma:flowers/flower_birch",
+      "gamma:flowers/flower_birch_tall",
       "minecraft:trees_birch",
-      "minecraft:flower_flower_forest",
       "minecraft:patch_grass_normal",
       "minecraft:brown_mushroom_normal",
       "minecraft:red_mushroom_normal",
       "minecraft:patch_sugar_cane",
-      "minecraft:patch_pumpkin",
-      "minecraft:patch_melon"
+      "minecraft:patch_pumpkin"
     ],
     [
       "minecraft:freeze_top_layer"

@@ -72,16 +72,14 @@
     ],
     [
       "minecraft:glow_lichen",
-      "minecraft:forest_flowers",
+      "gamma:flowers/flower_default",
       "minecraft:trees_birch_and_oak",
-      "minecraft:flower_default",
       "minecraft:patch_grass_normal",
       "gamma:patch_grass_ferns",
       "minecraft:patch_dead_bush",
       "gamma:patch_other_mushrooms",
       "minecraft:patch_sugar_cane",
-      "minecraft:patch_pumpkin",
-      "minecraft:patch_melon"
+      "minecraft:patch_pumpkin"
     ],
     [
       "minecraft:freeze_top_layer"
@@ -100,12 +98,6 @@
     ],
     "axolotls": [],
     "creature": [
-      {
-        "type": "alexsmobs:grizzly_bear",
-        "maxCount": 3,
-        "minCount": 3,
-        "weight": 16
-      },
       {
         "type": "minecraft:pig",
         "maxCount": 4,

@@ -75,16 +75,12 @@
     ],
     [
       "minecraft:glow_lichen",
-      "minecraft:flower_forest_flowers",
-      "minecraft:flower_flower_forest",
       "gamma:radiant_forest_vegetation",
-      "minecraft:flower_default",
       "gamma:patch_grass_ferns",
       "minecraft:patch_dead_bush",
       "gamma:patch_other_mushrooms",
       "minecraft:patch_sugar_cane",
-      "minecraft:patch_pumpkin",
-      "minecraft:patch_melon"
+      "minecraft:patch_pumpkin"
     ],
     [
       "minecraft:freeze_top_layer"

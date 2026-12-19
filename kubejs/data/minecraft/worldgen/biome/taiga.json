@@ -74,15 +74,13 @@
     [
       "minecraft:glow_lichen",
       "minecraft:patch_large_fern",
-      "minecraft:flower_forest_flowers",
+      "gamma:flowers/flower_default",
       "minecraft:trees_taiga",
-      "minecraft:flower_default",
       "minecraft:patch_grass_normal",
       "minecraft:brown_mushroom_taiga",
       "minecraft:red_mushroom_taiga",
       "minecraft:patch_sugar_cane",
       "minecraft:patch_pumpkin",
-      "minecraft:patch_melon",
       "minecraft:patch_berry_common"
     ],
     [
@@ -109,6 +107,12 @@
         "weight": 10
       },
       {
+        "type": "alexsmobs:grizzly_bear",
+        "maxCount": 3,
+        "minCount": 3,
+        "weight": 16
+      },
+      {
         "type": "minecraft:chicken",
         "maxCount": 4,
         "minCount": 4,
@@ -116,21 +120,9 @@
       },
       {
         "type": "minecraft:cat",
-        "maxCount": 4,
-        "minCount": 4,
-        "weight": 50
-      },
-      {
-        "type": "alexsmobs:blue_jay",
         "maxCount": 3,
-        "minCount": 1,
-        "weight": 8
-      },
-      {
-        "type": "alexsmobs:raccoon",
-        "maxCount": 2,
-        "minCount": 1,
-        "weight": 8
+        "minCount": 3,
+        "weight": 16
       }
     ],
     "misc": [],
@@ -179,6 +171,12 @@
         "maxCount": 5,
         "minCount": 1,
         "weight": 15
+      },
+      {
+        "type": "minecraft:cod",
+        "maxCount": 5,
+        "minCount": 1,
+        "weight": 12
       }
     ],
     "water_creature": [

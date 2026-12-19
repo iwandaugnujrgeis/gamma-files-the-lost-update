@@ -31,7 +31,7 @@ improvedMooshroomShearingEffects = true
 replaceBlazeSmoke = false
 animalFeedingParticles = true
 animalFeedingSoundVolume = 1.0
-underwaterEntityPoofBubbles = true
+underwaterEntityPoofBubbles = false
 improvedWetWolfShakeEffects = true
 improvedVillagerSweatingEffects = true
 
@@ -50,7 +50,7 @@ displaySleepingZsOnlyWhenSnoring = false
 adjustNameTagWhenSleeping = true
 
 [humanoids]
-drowningBubblesDisplayType = "THIRD_PERSON_ONLY"
+drowningBubblesDisplayType = "OFF"
 drowningBubblesDensity = 10
 drowningBubbleAlpha = 1.0
 forceDrowningBubblesToColumn = false
@@ -104,9 +104,9 @@ extinguishSteam = true
 [explosives]
 tntUpdateSmoke = false
 tntFlamesDensity = 1
-tntSparks = true
+tntSparks = false
 creeperSmoke = "DEFAULT"
-creeperSparks = true
+creeperSparks = false
 
 [splashes]
 splashEffects = false

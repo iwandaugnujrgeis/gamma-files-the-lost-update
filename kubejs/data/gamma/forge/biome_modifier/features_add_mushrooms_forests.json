@@ -2,6 +2,8 @@
   "type": "forge:add_features",
   "biomes": [
     "gamma:old_woods",
+    "minecraft:forest",
+    "gamma:snow_world",
     "minecraft:dark_forest",
     "minecraft:swamp",
     "minecraft:taiga"

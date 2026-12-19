@@ -4,12 +4,12 @@
     "default": "minecraft:dark_oak_checked",
     "features": [
       {
-        "chance": 0.08,
-        "feature": "coraline_systems:dark_oak_tree_with_walnuts_checked"
-      },
-      {
         "chance": 0.4,
         "feature": "coraline_systems:dark_fancy_oak_checked"
+      },
+      {
+        "chance": 0.1,
+        "feature": "minecraft:oak_bees_002"
       }
     ]
   }

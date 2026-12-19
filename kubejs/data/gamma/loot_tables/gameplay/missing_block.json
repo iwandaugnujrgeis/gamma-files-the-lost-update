@@ -283,11 +283,6 @@
         {
           "type": "minecraft:item",
           "weight": 1,
-          "name": "supplementaries:redstone_illuminator"
-        },
-        {
-          "type": "minecraft:item",
-          "weight": 1,
           "functions": [
             {
               "function": "set_damage",

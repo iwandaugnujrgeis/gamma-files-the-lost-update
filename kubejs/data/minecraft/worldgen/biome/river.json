@@ -74,14 +74,13 @@
       "minecraft:glow_lichen",
       "minecraft:patch_tall_grass_2",
       "minecraft:trees_birch_and_oak",
-      "minecraft:flower_default",
       "minecraft:patch_grass_jungle",
       "minecraft:brown_mushroom_normal",
       "minecraft:red_mushroom_normal",
       "minecraft:patch_sugar_cane",
       "minecraft:patch_pumpkin",
-      "minecraft:patch_melon",
-      "minecraft:seagrass_river"
+      "minecraft:seagrass_river",
+      "coraline_systems:river_lilypad"
     ],
     [
       "minecraft:freeze_top_layer"

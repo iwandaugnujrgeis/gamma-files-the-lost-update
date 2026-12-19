@@ -7,11 +7,15 @@
         "type": "minecraft:weighted_list",
         "distribution": [
           {
-            "data": 3,
-            "weight": 9
+            "data": 10,
+            "weight": 5
           },
           {
-            "data": 4,
+            "data": 5,
+            "weight": 3
+          },
+          {
+            "data": 1,
             "weight": 1
           }
         ]

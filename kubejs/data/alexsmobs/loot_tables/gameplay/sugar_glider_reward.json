@@ -30,12 +30,6 @@
         },
         {
           "type": "minecraft:item",
-          "weight": 4,
-          "functions": [],
-          "name": "minecraft:moss_carpet"
-        },
-        {
-          "type": "minecraft:item",
           "weight": 10,
           "functions": [],
           "name": "minecraft:feather"

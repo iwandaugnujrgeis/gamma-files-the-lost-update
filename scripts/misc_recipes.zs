@@ -740,15 +740,6 @@ craftingTable.addShapedMirroredMeta("easel", MirrorAxis.HORIZONTAL, <item:easel_
   [<tag:items:minecraft:planks>, <tag:items:minecraft:planks>],
   [<tag:items:minecraft:planks>, <tag:items:minecraft:planks>]], "", <constant:minecraft:recipe/category/crafting:redstone>);
 
-// Need more time for this...
-craftingTable.remove(<item:supplementaries:redstone_illuminator>);
-/*
-craftingTable.addShapedMeta("redstone_illuminator", <item:supplementaries:redstone_illuminator>, [
-  [<item:minecraft:air>, <item:minecraft:redstone>, <item:minecraft:air>], 
-  [<item:minecraft:redstone>, <item:minecraft:ender_pearl>, <item:minecraft:redstone>], 
-  [<item:minecraft:air>, <item:minecraft:redstone>, <item:minecraft:air>]], "", <constant:minecraft:recipe/category/crafting:misc>);
-  */
-
 craftingTable.remove(<item:minecraft:dispenser>);
 craftingTable.addShapedMeta("dispenser", <item:minecraft:dispenser>, [
   [<item:minecraft:cobblestone>, <item:minecraft:cobblestone>, <item:minecraft:cobblestone>],

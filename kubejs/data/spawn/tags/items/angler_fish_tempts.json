@@ -2,7 +2,6 @@
   "replace": false,
   "values": [
     "minecraft:glow_berries",
-    "minecraft:glowstone",
     "#spawn:angler_fish_likes"
   ]
 }

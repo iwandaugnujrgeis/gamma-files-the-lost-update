@@ -31,7 +31,7 @@ glintStrength:0.75
 damageTiltStrength:1.0
 highContrast:false
 gamma:0.0
-renderDistance:8
+renderDistance:10
 simulationDistance:8
 entityDistanceScaling:2.0
 guiScale:6
@@ -50,10 +50,10 @@ soundDevice:""
 chatVisibility:0
 chatOpacity:1.0
 chatLineSpacing:0.0
-textBackgroundOpacity:0.3054118984741785
+textBackgroundOpacity:0.30483421361502355
 backgroundForChatOnly:true
 hideServerAddress:false
-advancedItemTooltips:true
+advancedItemTooltips:false
 pauseOnLostFocus:true
 overrideWidth:0
 overrideHeight:0
@@ -117,8 +117,8 @@ key_key.hotbar.8:key.keyboard.8
 key_key.hotbar.9:key.keyboard.9
 key_key.picturemode.open:key.keyboard.m
 key_key.coraline_systems.toggle_recipe_book:key.keyboard.r
-soundCategory_master:1.0
-soundCategory_music:0.0
+soundCategory_master:0.0
+soundCategory_music:0.4036916813380282
 soundCategory_record:1.0
 soundCategory_weather:0.8047645246478874
 soundCategory_block:0.707394366197183
@@ -135,4 +135,8 @@ modelPart_left_pants_leg:true
 modelPart_right_pants_leg:true
 modelPart_hat:true
 coralineMusicFrequency:0
-coralineFadeEffects:0
+key_key.spectatorOutlines:key.keyboard.unknown
+coralineFadeEffects:1
+key_key.loadToolbarActivator:key.keyboard.x
+key_key.entityculling.toggle:key.keyboard.unknown
+key_key.saveToolbarActivator:key.keyboard.c

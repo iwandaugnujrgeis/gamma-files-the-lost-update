@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "kubejs:pumpkin_slice"
+    }
+  ],
+  "result": {
+    "count": 1,
+    "item": "minecraft:pumpkin_seeds"
+  },
+  "show_notification": true
+}

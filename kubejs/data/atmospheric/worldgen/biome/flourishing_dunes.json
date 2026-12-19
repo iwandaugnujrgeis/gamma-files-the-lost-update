@@ -6,21 +6,18 @@
       "minecraft:canyon"
     ]
   },
-  "downfall": 0.7,
-  "temperature": 0.65,
+  "downfall": 0.0,
   "effects": {
-    "fog_color": 8766719,
+    "fog_color": 14988944,
     "mood_sound": {
       "block_search_extent": 8,
       "offset": 2.0,
       "sound": "minecraft:ambient.cave",
       "tick_delay": 6000
     },
-    "sky_color": 8044543,
+    "sky_color": 7254527,
     "water_color": 4159204,
-    "water_fog_color": 329011,
-    "grass_color": 8506981,
-    "foliage_color": 6398280
+    "water_fog_color": 329011
   },
   "features": [
     [],
@@ -28,8 +25,13 @@
       "minecraft:lake_lava_underground",
       "minecraft:lake_lava_surface"
     ],
-    [],
     [
+      "minecraft:amethyst_geode",
+      "atmospheric:dune_rock_extra"
+    ],
+    [
+      "minecraft:fossil_upper",
+      "minecraft:fossil_lower",
       "minecraft:monster_room",
       "minecraft:monster_room_deep"
     ],
@@ -40,6 +42,8 @@
       "minecraft:ore_gravel",
       "minecraft:ore_granite_upper",
       "minecraft:ore_granite_lower",
+      "minecraft:ore_diorite_upper",
+      "minecraft:ore_diorite_lower",
       "minecraft:ore_andesite_upper",
       "minecraft:ore_andesite_lower",
       "minecraft:ore_tuff",
@@ -58,11 +62,10 @@
       "minecraft:ore_lapis",
       "minecraft:ore_lapis_buried",
       "minecraft:ore_copper",
-      "gamma:ore_chimes",
-      "spelunkery:tangle_roots_ceiling",
       "minecraft:underwater_magma",
+      "minecraft:disk_sand",
       "minecraft:disk_clay",
-      "gamma:lake_water_surface"
+      "minecraft:disk_gravel"
     ],
     [],
     [
@@ -71,125 +74,105 @@
     ],
     [
       "minecraft:glow_lichen",
-      "minecraft:forest_flowers",
-      "sweety_garden:wood_anemone_patchs",
-      "gamma:still_woods_vegetation",
-      "minecraft:patch_grass_normal",
+      "minecraft:patch_dead_bush_2",
       "minecraft:brown_mushroom_normal",
       "minecraft:red_mushroom_normal",
-      "gamma:patch_other_mushrooms",
+      "minecraft:patch_sugar_cane",
       "minecraft:patch_pumpkin",
-      "minecraft:patch_melon"
+      "atmospheric:patch_arid_sprouts",
+      "atmospheric:flower_flourishing_dunes",
+      "atmospheric:patch_dune_grass",
+      "atmospheric:flourishing_dunes_yucca_trees",
+      "atmospheric:trees_flourishing_dunes",
+      "atmospheric:patch_yucca_flower_extra",
+      "atmospheric:patch_aloe_vera_extra",
+      "atmospheric:patch_barrel_cactus_flourishing_dunes",
+      "atmospheric:patch_agave_large"
     ],
     [
       "minecraft:freeze_top_layer"
     ]
   ],
-  "has_precipitation": true,
+  "has_precipitation": false,
   "spawn_costs": {},
   "spawners": {
-    "monster": [
-      {
-        "type": "minecraft:spider",
-        "weight": 100,
-        "minCount": 4,
-        "maxCount": 4
-      },
-      {
-        "type": "minecraft:zombie",
-        "weight": 95,
-        "minCount": 4,
-        "maxCount": 4
-      },
-      {
-        "type": "minecraft:skeleton",
-        "weight": 100,
-        "minCount": 4,
-        "maxCount": 4
-      },
-      {
-        "type": "minecraft:creeper",
-        "weight": 100,
-        "minCount": 4,
-        "maxCount": 4
-      },
-      {
-        "type": "minecraft:slime",
-        "weight": 100,
-        "minCount": 4,
-        "maxCount": 4
-      }
-    ],
-    "creature": [
-      {
-        "type": "spawn:hamster",
-        "weight": 20,
-        "minCount": 3,
-        "maxCount": 3
-      },
-      {
-        "type": "minecraft:sheep",
-        "weight": 8,
-        "minCount": 4,
-        "maxCount": 4
-      },
-      {
-        "type": "minecraft:chicken",
-        "weight": 5,
-        "minCount": 4,
-        "maxCount": 4
-      },
-      {
-        "type": "minecraft:cow",
-        "weight": 8,
-        "minCount": 4,
-        "maxCount": 4
-      },
-      {
-        "type": "minecraft:wolf",
-        "weight": 5,
-        "minCount": 4,
-        "maxCount": 4
-      },
-      {
-        "type": "alexsmobs:sugar_glider",
-        "weight": 2,
-        "maxCount": 4,
-        "minCount": 2
-      }
-    ],
     "ambient": [
       {
         "type": "minecraft:bat",
-        "weight": 10,
+        "maxCount": 8,
         "minCount": 8,
-        "maxCount": 8
+        "weight": 10
       }
     ],
     "axolotls": [],
-    "underground_water_creature": [],
-    "water_ambient": [
+    "creature": [],
+    "misc": [],
+    "monster": [
       {
-        "type": "minecraft:salmon",
-        "maxCount": 5,
-        "minCount": 1,
-        "weight": 15
+        "type": "minecraft:spider",
+        "maxCount": 4,
+        "minCount": 4,
+        "weight": 100
       },
       {
-        "type": "alexsmobs:catfish",
-        "maxCount": 2,
+        "type": "minecraft:zombie",
+        "maxCount": 4,
+        "minCount": 4,
+        "weight": 19
+      },
+      {
+        "type": "minecraft:zombie_villager",
+        "maxCount": 1,
         "minCount": 1,
         "weight": 1
-      }
-    ],
-    "water_creature": [
+      },
       {
-        "type": "minecraft:squid",
+        "type": "minecraft:skeleton",
+        "maxCount": 4,
+        "minCount": 4,
+        "weight": 100
+      },
+      {
+        "type": "minecraft:creeper",
+        "maxCount": 4,
+        "minCount": 4,
+        "weight": 100
+      },
+      {
+        "type": "minecraft:slime",
+        "maxCount": 4,
+        "minCount": 4,
+        "weight": 100
+      },
+      {
+        "type": "minecraft:enderman",
         "maxCount": 4,
         "minCount": 1,
-        "weight": 2
+        "weight": 10
+      },
+      {
+        "type": "minecraft:witch",
+        "maxCount": 1,
+        "minCount": 1,
+        "weight": 5
+      },
+      {
+        "type": "minecraft:husk",
+        "maxCount": 4,
+        "minCount": 4,
+        "weight": 80
       }
     ],
-    "misc": []
-  }
+    "underground_water_creature": [
+      {
+        "type": "minecraft:glow_squid",
+        "maxCount": 6,
+        "minCount": 4,
+        "weight": 10
+      }
+    ],
+    "water_ambient": [],
+    "water_creature": []
+  },
+  "temperature": 2.0
 }
