@@ -1,5 +1,5 @@
 {
-  "parent": "gamma:nether/obtain_quartz",
+  "parent": "gamma:story/redstone",
   "criteria": {
     "observers": {
       "trigger": "minecraft:placed_block",

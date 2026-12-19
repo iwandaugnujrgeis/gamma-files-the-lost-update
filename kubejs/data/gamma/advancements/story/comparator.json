@@ -1,5 +1,5 @@
 {
-  "parent": "gamma:nether/obtain_quartz",
+  "parent": "gamma:story/redstone_torch",
   "criteria": {
     "chiseled_bookshelf": {
       "conditions": {
@@ -186,8 +186,7 @@
     "frame": "task",
     "hidden": false,
     "icon": {
-      "item": "citadel:fancy_item",
-      "nbt": "{DisplayItem:\"minecraft:comparator\", DisplayBob:1, DisplayZoom:0, DisplayScale:1, DisplaySpin:0, DisplayShake:0}"
+      "item": "minecraft:comparator"
     },
     "show_toast": true,
     "title": {

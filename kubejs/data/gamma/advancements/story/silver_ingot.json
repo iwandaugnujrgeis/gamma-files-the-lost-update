@@ -1,5 +1,5 @@
 {
-  "parent": "gamma:story/enter_skylands",
+  "parent": "gamma:waiting_room/test",
   "display": {
     "icon": {
       "item": "kubejs:raw_silver"

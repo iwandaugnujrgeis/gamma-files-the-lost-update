@@ -1,5 +1,5 @@
 {
-  "parent": "gamma:story/craft_diamond_pickaxe",
+  "parent": "gamma:waiting_room/test",
   "criteria": {
     "obsidian": {
       "conditions": {

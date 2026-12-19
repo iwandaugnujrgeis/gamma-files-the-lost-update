@@ -1,5 +1,5 @@
 {
-  "parent": "gamma:story/smelt_copper",
+  "parent": "gamma:story/test",
   "criteria": {
     "tune": {
       "trigger": "coraline_systems:tune_note_block"

@@ -1,5 +1,5 @@
 {
-  "parent": "gamma:story/obtain_leather",
+  "parent": "gamma:story/test",
   "criteria": {
     "walk_on_powder_snow_with_leather_boots": {
       "conditions": {
