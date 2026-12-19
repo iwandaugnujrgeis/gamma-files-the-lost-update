@@ -19,13 +19,11 @@
     "requirement": {
       "trigger": "coraline_systems:player_crafted", 
       "conditions": {
-        "item": [
-          {
-            "items": [
-              "kubejs:dough"
-            ]
-          }
-        ]
+        "item": {
+          "items": [
+            "kubejs:dough"
+          ]
+        }
       }
     }
   }
