@@ -4,8 +4,8 @@
       "minecraft:cave"
     ]
   },
-  "creature_spawn_probability": 0.01,
-  "downfall": 0.4,
+  "downfall": 0.7,
+  "temperature": 0.65,
   "effects": {
     "fog_color": 8766719,
     "mood_sound": {
@@ -28,10 +28,17 @@
   },
   "features": [
     [],
-    [],
-    [],
     [
-      "minecraft:monster_room"
+      "minecraft:lake_lava_underground",
+      "minecraft:lake_lava_surface"
+    ],
+    [
+      "coraline_systems:rock_salt_patch"
+    ],
+    [
+      "minecraft:monster_room",
+      "minecraft:monster_room_deep",
+      "coraline_systems:labyrinth"
     ],
     [],
     [],
@@ -50,31 +57,60 @@
       "rediscovered:granite_ore",
       "rediscovered:andesite_ore",
       "rediscovered:calcite_ore",
-      "rediscovered:clay_ore"
+      "rediscovered:clay_ore",
+      "rediscovered:skylands_ore_chimes",
+      "rediscovered:skylands_ore_silver_large",
+      "rediscovered:skylands_ore_silver_small",
+      "rediscovered:skylands_quartz_ore",
+      "gamma:cement_blob"
+    ],
+    [
+      "coraline_systems:phantom_tunnel",
+      "coraline_systems:mirror_dungeon"
     ],
     [],
-    [],
     [
-      "rediscovered:cherry_tree",
-      "rediscovered:flower_cherry_sparse",
-      "rediscovered:classic_flowers",
-      "minecraft:patch_grass_normal"
+      "minecraft:glow_lichen",
+      "gamma:flowers/flower_default",
+      "minecraft:patch_tall_grass_2",
+      "minecraft:trees_plains",
+      "minecraft:patch_grass_normal",
+      "minecraft:brown_mushroom_normal",
+      "minecraft:red_mushroom_normal",
+      "minecraft:patch_sugar_cane",
+      "minecraft:patch_pumpkin",
+      "sweety_garden:cyan_poppy_patchs"
     ],
     [
       "rediscovered:ice_and_snow_skylands"
     ]
   ],
   "has_precipitation": true,
-  "spawn_costs": {
-    "minecraft:giant": {
-      "charge": 6.5,
-      "energy_budget": 1.0
-    }
-  },
+  "creature_spawn_probability": 0.08,
+  "spawn_costs": {},
   "spawners": {
     "ambient": [],
     "axolotls": [],
-    "creature": [],
+    "creature": [
+      {
+        "type": "minecraft:sheep",
+        "maxCount": 4,
+        "minCount": 4,
+        "weight": 12
+      },
+      {
+        "type": "minecraft:cow",
+        "maxCount": 4,
+        "minCount": 4,
+        "weight": 8
+      },
+      {
+        "type": "minecraft:horse",
+        "maxCount": 6,
+        "minCount": 2,
+        "weight": 6
+      }
+    ],
     "misc": [],
     "monster": [
       {
@@ -82,18 +118,30 @@
         "maxCount": 1,
         "minCount": 1,
         "weight": 1
+      },
+      {
+        "type": "coraline_systems:orb",
+        "maxCount": 1,
+        "minCount": 1,
+        "weight": 10
       }
     ],
     "underground_water_creature": [],
-    "water_ambient": [],
-    "water_creature": [
+    "water_ambient": [
       {
         "type": "rediscovered:fish",
-        "maxCount": 2,
-        "minCount": 2,
-        "weight": 1
+        "maxCount": 4,
+        "minCount": 3,
+        "weight": 7
+      }
+    ],
+    "water_creature": [
+      {
+        "type": "minecraft:squid",
+        "maxCount": 4,
+        "minCount": 1,
+        "weight": 2
       }
     ]
-  },
-  "temperature": 0.5
+  }
 }

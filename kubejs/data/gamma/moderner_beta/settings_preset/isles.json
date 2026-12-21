@@ -1,10 +1,4 @@
 {
-  "description": {
-    "text": "Gamma biomes on a large main island with scattered outer islands and ocean."
-  },
-  "name": {
-    "text": "Gamma Isles"
-  },
   "chunkSettings": {
     "moderner_beta:provider": "moderner_beta:noise_3d",
     "moderner_beta:cave_generation": {

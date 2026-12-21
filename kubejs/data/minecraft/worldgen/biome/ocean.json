@@ -29,13 +29,18 @@
       "minecraft:lake_lava_surface"
     ],
     [
-      "gamma:forest_stone"
+      "gamma:forest_stone",
+      "coraline_systems:rock_salt_patch"
     ],
     [
       "minecraft:monster_room",
-      "minecraft:monster_room_deep"
+      "minecraft:monster_room_deep",
+      "coraline_systems:labyrinth"
     ],
-    [],
+    [
+      "coraline_systems:stone_spike",
+      "coraline_systems:fallen_tree_rosewood"
+    ],
     [],
     [
       "minecraft:ore_dirt",
@@ -61,14 +66,22 @@
       "minecraft:ore_lapis_buried",
       "minecraft:ore_copper",
       "gamma:ore_chimes",
-      "spelunkery:tangle_roots_ceiling",
       "minecraft:underwater_magma",
       "minecraft:disk_sand",
       "minecraft:disk_clay",
       "minecraft:disk_gravel",
-      "gamma:lake_water_surface"
+      "gamma:lake_water_surface",
+      "gamma:cement_blob",
+      "gamma:ore_shale_ocean",
+      "gamma:ore_silver_large",
+      "gamma:ore_silver_small",
+      "gamma:quartz_ore_nether",
+      "gamma:soapstone_patch"
     ],
-    [],
+    [
+      "coraline_systems:phantom_tunnel",
+      "coraline_systems:mirror_dungeon"
+    ],
     [
       "minecraft:spring_water",
       "minecraft:spring_lava"
@@ -84,7 +97,8 @@
       "minecraft:patch_melon",
       "minecraft:warm_ocean_vegetation",
       "minecraft:seagrass_warm",
-      "minecraft:sea_pickle"
+      "minecraft:sea_pickle",
+      "sweety_garden:cyan_poppy_patchs"
     ],
     [
       "minecraft:freeze_top_layer"
@@ -147,6 +161,18 @@
         "maxCount": 4,
         "minCount": 1,
         "weight": 10
+      },
+      {
+        "type": "coraline_systems:helper",
+        "maxCount": 3,
+        "minCount": 1,
+        "weight": 70
+      },
+      {
+        "type": "coraline_systems:orb",
+        "maxCount": 1,
+        "minCount": 1,
+        "weight": 10
       }
     ],
     "underground_water_creature": [
@@ -175,6 +201,12 @@
         "maxCount": 6,
         "minCount": 3,
         "weight": 80
+      },
+      {
+        "type": "alexsmobs:comb_jelly",
+        "maxCount": 3,
+        "minCount": 1,
+        "weight": 60
       }
     ],
     "water_creature": [

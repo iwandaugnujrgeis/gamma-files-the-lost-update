@@ -97,6 +97,15 @@ const removedCompletely = [
   'supplementaries:pulley_block',
   'supplementaries:turn_table',
   'rediscovered:nether_reactor_core',
+  'minecraft:prismarine',
+  'minecraft:prismarine_bricks',
+  'minecraft:dark_prismarine',
+  'minecraft:prismarine_slab',
+  'minecraft:prismarine_stairs',
+  'minecraft:prismarine_brick_slab',
+  'minecraft:prismarine_brick_stairs',
+  'minecraft:dark_prismarine_slab',
+  'minecraft:dark_prismarine_stairs',
   'minecraft:prismarine_crystals',
   'minecraft:soul_sand',
   'caverns_and_chasms:moschatel',
@@ -3619,6 +3628,7 @@ const removedCompletely = [
   'upgrade_aquatic:pillow_coralstone_wall',
   'upgrade_aquatic:pink_jelly_torch',
   'upgrade_aquatic:predator_pottery_sherd',
+  'upgrade_aquatic:prismarine_coral_block',
   'upgrade_aquatic:prismarine_coralstone',
   'upgrade_aquatic:prismarine_coralstone_slab',
   'upgrade_aquatic:prismarine_coralstone_stairs',
@@ -3679,30 +3689,10 @@ const removedCompletely = [
   'upgrade_aquatic:yellow_jelly_torch'
 ]
 
-const removedCompletelySet = new Set(removedCompletely)
-const $ForgeRegistries = Java.loadClass('net.minecraftforge.registries.ForgeRegistries')
-
 ServerEvents.recipes(event => {
-  event.remove({ input: removedCompletely })
-
-  event.forEachRecipe({}, recipe => {
-    const outputs = recipe.outputValues()
-    for (let outputIndex = 0; outputIndex < outputs.length; outputIndex++) {
-      const outputValue = outputs[outputIndex].getValue()
-      if (outputValue == null) continue
-
-      const outputCount = outputValue.length === undefined ? 1 : outputValue.length
-      for (let itemIndex = 0; itemIndex < outputCount; itemIndex++) {
-        const output = outputValue.length === undefined ? outputValue : outputValue[itemIndex]
-        if (output == null || output.item == null) continue
-
-        const outputId = $ForgeRegistries.ITEMS.getKey(output.item.getItem()).toString()
-        if (removedCompletelySet.has(outputId)) {
-          recipe.remove()
-          return
-        }
-      }
-    }
+  removedCompletely.forEach(item => {
+    event.remove({ input: item })
+    event.remove({ output: item })
   })
 })
 

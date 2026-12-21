@@ -12,10 +12,17 @@
           "seed": 100,
           "targets": [
             {
+              "weight": 257,
+              "data": {
+                "type": "biome",
+                "value": "rediscovered:skylands"
+              }
+            },
+            {
               "weight": 194,
               "data": {
                 "type": "biome",
-                "value": "rediscovered:forest"
+                "value": "rediscovered:rainforest"
               }
             },
             {
@@ -24,88 +31,6 @@
                 "type": "biome",
                 "value": "rediscovered:wooded_skylands"
               }
-            },
-            {
-              "weight": 157,
-              "data": {
-                "type": "biome",
-                "value": "rediscovered:birch_forest"
-              }
-            },
-            {
-              "weight": 157,
-              "data": {
-                "type": "biome",
-                "value": "rediscovered:taiga"
-              }
-            },
-            {
-              "weight": 157,
-              "data": {
-                "type": "biome",
-                "value": "rediscovered:plains"
-              }
-            },
-            {
-              "weight": 137,
-              "data": {
-                "type": "biome",
-                "value": "rediscovered:swamp"
-              }
-            },
-            {
-              "weight": 123,
-              "data": {
-                "type": "biome",
-                "value": "rediscovered:dark_forest"
-              }
-            },
-            {
-              "weight": 112,
-              "data": {
-                "type": "biome",
-                "value": "rediscovered:jungle"
-              }
-            },
-            {
-              "weight": 112,
-              "data": {
-                "type": "biome",
-                "value": "rediscovered:old_woods"
-              }
-            },
-            {
-              "weight": 15,
-              "data": {
-                "type": "biome",
-                "value": "rediscovered:mushroom_fields"
-              }
-            }
-          ]
-        },
-        {
-          "type": "moderner_beta:predicate_overlay",
-          "parent": "land",
-          "id": "land",
-          "seed": 301,
-          "targets": [
-            {
-              "predicate": {
-                "condition": "moderner_beta:all_of",
-                "terms": [
-                  {
-                    "condition": "moderner_beta:single_match",
-                    "biome": "rediscovered:birch_forest"
-                  },
-                  {
-                    "condition": "moderner_beta:random_chance",
-                    "numerator": 1,
-                    "denominator": 3
-                  }
-                ]
-              },
-              "result": "rediscovered:old_growth_birch_forest",
-              "type": "biome"
             }
           ]
         },
@@ -130,51 +55,7 @@
                   }
                 ]
               },
-              "result": "rediscovered:cold_skylands",
-              "type": "biome"
-            }
-          ]
-        },
-        {
-          "type": "moderner_beta:predicate_overlay",
-          "parent": "land",
-          "id": "land",
-          "seed": 300,
-          "targets": [
-            {
-              "predicate": {
-                "condition": "moderner_beta:all_of",
-                "terms": [
-                  {
-                    "condition": "moderner_beta:single_match",
-                    "biome": "rediscovered:taiga"
-                  },
-                  {
-                    "condition": "moderner_beta:random_chance",
-                    "numerator": 1,
-                    "denominator": 3
-                  }
-                ]
-              },
-              "result": "rediscovered:snowy_taiga",
-              "type": "biome"
-            },
-            {
-              "predicate": {
-                "condition": "moderner_beta:all_of",
-                "terms": [
-                  {
-                    "condition": "moderner_beta:single_match",
-                    "biome": "rediscovered:forest"
-                  },
-                  {
-                    "condition": "moderner_beta:random_chance",
-                    "numerator": 1,
-                    "denominator": 6
-                  }
-                ]
-              },
-              "result": "rediscovered:flower_forest",
+              "result": "rediscovered:snowy_skylands",
               "type": "biome"
             }
           ]
@@ -191,7 +72,7 @@
                 "terms": [
                   {
                     "condition": "moderner_beta:single_match",
-                    "biome": "rediscovered:forest"
+                    "biome": "rediscovered:rainforest"
                   },
                   {
                     "condition": "moderner_beta:random_chance",
@@ -200,33 +81,7 @@
                   }
                 ]
               },
-              "result": "rediscovered:snow_world",
-              "type": "biome"
-            }
-          ]
-        },
-        {
-          "type": "moderner_beta:predicate_overlay",
-          "parent": "land",
-          "id": "land",
-          "seed": 303,
-          "targets": [
-            {
-              "predicate": {
-                "condition": "moderner_beta:all_of",
-                "terms": [
-                  {
-                    "condition": "moderner_beta:single_match",
-                    "biome": "rediscovered:plains"
-                  },
-                  {
-                    "condition": "moderner_beta:random_chance",
-                    "numerator": 1,
-                    "denominator": 6
-                  }
-                ]
-              },
-              "result": "rediscovered:meadow",
+              "result": "rediscovered:snowy_rainforest",
               "type": "biome"
             }
           ]
@@ -236,26 +91,7 @@
           "parent": "land",
           "id": "land",
           "seed": 304,
-          "targets": [
-            {
-              "predicate": {
-                "condition": "moderner_beta:all_of",
-                "terms": [
-                  {
-                    "condition": "moderner_beta:single_match",
-                    "biome": "rediscovered:plains"
-                  },
-                  {
-                    "condition": "moderner_beta:random_chance",
-                    "numerator": 1,
-                    "denominator": 3
-                  }
-                ]
-              },
-              "result": "rediscovered:extreme_hills",
-              "type": "biome"
-            }
-          ]
+          "targets": []
         },
         {
           "type": "moderner_beta:fuzzy_zoom",
@@ -303,7 +139,7 @@
     "moderner_beta:cave_generation": {
       "fixCaveBorders": true,
       "forceBetaCanyons": false,
-      "forceBetaCaves": false,
+      "forceBetaCaves": true,
       "seedMethod": "beta",
       "useCarvers": true,
       "useNoiseCaves": false
@@ -381,8 +217,8 @@
     },
     "moderner_beta:provider": "moderner_beta:noise_3d",
     "moderner_beta:surface_properties": {
-      "bedrockHoles": true,
-      "enableBeaches": true,
+      "bedrockHoles": false,
+      "enableBeaches": false,
       "erosion": true,
       "flipNoiseCoordinates": false,
       "generateBeaches": false,

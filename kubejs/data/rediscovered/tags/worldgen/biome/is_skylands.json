@@ -1,0 +1,17 @@
+{
+  "replace": true,
+  "values": [
+    "rediscovered:cold_forest",
+    "rediscovered:flower_rainforest",
+    "rediscovered:pale_forest",
+    "rediscovered:rainforest",
+    "rediscovered:tall_cold_forest",
+    "rediscovered:tall_pale_forest",
+    "rediscovered:tropical_forest",
+    "rediscovered:skylands",
+    "rediscovered:snowy_rainforest",
+    "rediscovered:snowy_skylands",
+    "rediscovered:spore_moor",
+    "rediscovered:wooded_skylands"
+  ]
+}

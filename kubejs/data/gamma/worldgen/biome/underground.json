@@ -28,10 +28,13 @@
       "minecraft:lake_lava_underground",
       "minecraft:lake_lava_surface"
     ],
-    [],
+    [
+      "coraline_systems:rock_salt_patch"
+    ],
     [
       "minecraft:monster_room",
-      "minecraft:monster_room_deep"
+      "minecraft:monster_room_deep",
+      "coraline_systems:labyrinth"
     ],
     [],
     [
@@ -61,15 +64,21 @@
       "minecraft:ore_lapis",
       "minecraft:ore_lapis_buried",
       "minecraft:ore_copper",
-      "spelunkery:tangle_roots_ceiling",
       "minecraft:underwater_magma",
       "minecraft:disk_sand",
       "minecraft:disk_clay",
       "minecraft:disk_gravel",
       "gamma:lake_water_surface",
-      "coraline_systems:magma_conversion"
+      "coraline_systems:magma_conversion",
+      "gamma:cement_blob",
+      "gamma:ore_silver_large",
+      "gamma:ore_silver_small",
+      "gamma:quartz_ore_nether"
     ],
-    [],
+    [
+      "coraline_systems:phantom_tunnel",
+      "coraline_systems:mirror_dungeon"
+    ],
     [
       "minecraft:spring_water",
       "minecraft:spring_lava"
@@ -78,7 +87,8 @@
       "minecraft:glow_lichen",
       "caverns_and_chasms:false_hope",
       "coraline_systems:mixed_cave_mushroom",
-      "gamma:patch_other_mushrooms"
+      "gamma:patch_other_mushrooms",
+      "sweety_garden:cyan_poppy_patchs"
     ],
     [
       "minecraft:freeze_top_layer"
@@ -129,6 +139,18 @@
         "weight": 10,
         "minCount": 1,
         "maxCount": 4
+      },
+      {
+        "type": "coraline_systems:helper",
+        "maxCount": 3,
+        "minCount": 1,
+        "weight": 70
+      },
+      {
+        "type": "coraline_systems:orb",
+        "maxCount": 1,
+        "minCount": 1,
+        "weight": 10
       }
     ],
     "creature": [

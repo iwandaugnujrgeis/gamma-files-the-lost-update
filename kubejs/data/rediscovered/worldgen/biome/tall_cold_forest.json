@@ -1,0 +1,171 @@
+{
+  "carvers": {
+    "air": [
+      "minecraft:cave"
+    ]
+  },
+  "creature_spawn_probability": 0.04,
+  "downfall": 0.7,
+  "temperature": 0.65,
+  "effects": {
+    "fog_color": 8766719,
+    "mood_sound": {
+      "block_search_extent": 8,
+      "offset": 2.0,
+      "sound": "minecraft:ambient.cave",
+      "tick_delay": 6000
+    },
+    "music": {
+      "max_delay": 24000,
+      "min_delay": 12000,
+      "replace_current_music": true,
+      "sound": "gamma:music.skylands"
+    },
+    "sky_color": 8044543,
+    "water_color": 4159204,
+    "water_fog_color": 329011,
+    "grass_color": 8506981,
+    "foliage_color": 6398280
+  },
+  "features": [
+    [],
+    [
+      "minecraft:lake_lava_underground",
+      "minecraft:lake_lava_surface"
+    ],
+    [
+      "gamma:forest_stone",
+      "coraline_systems:rock_salt_patch"
+    ],
+    [
+      "minecraft:monster_room",
+      "minecraft:monster_room_deep",
+      "coraline_systems:labyrinth"
+    ],
+    [],
+    [],
+    [
+      "minecraft:ore_dirt",
+      "rediscovered:coal_ore",
+      "rediscovered:iron_ore",
+      "rediscovered:iron_ore_burried",
+      "rediscovered:gold_ore",
+      "rediscovered:lapis_ore",
+      "rediscovered:diamond_ore_burried",
+      "rediscovered:redstone_ore",
+      "rediscovered:ruby_ore_small",
+      "rediscovered:ruby_ore_burried",
+      "rediscovered:copper_ore",
+      "rediscovered:granite_ore",
+      "rediscovered:andesite_ore",
+      "rediscovered:calcite_ore",
+      "rediscovered:clay_ore",
+      "rediscovered:skylands_ore_chimes",
+      "rediscovered:skylands_ore_silver_large",
+      "rediscovered:skylands_ore_silver_small",
+      "rediscovered:skylands_quartz_ore",
+      "gamma:cement_blob"
+    ],
+    [
+      "coraline_systems:phantom_tunnel",
+      "coraline_systems:mirror_dungeon"
+    ],
+    [],
+    [
+      "minecraft:glow_lichen",
+      "minecraft:patch_large_fern",
+      "minecraft:trees_old_growth_spruce_taiga",
+      "gamma:flowers/flower_old_woods",
+      "minecraft:patch_grass_taiga",
+      "minecraft:patch_dead_bush",
+      "minecraft:brown_mushroom_old_growth",
+      "minecraft:red_mushroom_old_growth",
+      "minecraft:brown_mushroom_normal",
+      "minecraft:red_mushroom_normal",
+      "gamma:patch_other_mushrooms",
+      "minecraft:patch_sugar_cane",
+      "minecraft:patch_pumpkin",
+      "minecraft:patch_berry_common",
+      "sweety_garden:cyan_poppy_patchs"
+    ],
+    [
+      "rediscovered:ice_and_snow_skylands"
+    ]
+  ],
+  "has_precipitation": true,
+  "spawn_costs": {},
+  "spawners": {
+    "ambient": [],
+    "axolotls": [],
+    "creature": [
+      {
+        "type": "alexsmobs:raccoon",
+        "maxCount": 3,
+        "minCount": 1,
+        "weight": 12
+      },
+      {
+        "type": "minecraft:pig",
+        "maxCount": 4,
+        "minCount": 1,
+        "weight": 10
+      },
+      {
+        "type": "alexsmobs:moose",
+        "maxCount": 3,
+        "minCount": 1,
+        "weight": 10
+      },
+      {
+        "type": "minecraft:chicken",
+        "maxCount": 4,
+        "minCount": 4,
+        "weight": 10
+      },
+      {
+        "type": "minecraft:wolf",
+        "maxCount": 3,
+        "minCount": 1,
+        "weight": 8
+      },
+      {
+        "type": "alexsmobs:blue_jay",
+        "maxCount": 3,
+        "minCount": 1,
+        "weight": 4
+      }
+    ],
+    "misc": [],
+    "monster": [
+      {
+        "type": "minecraft:giant",
+        "maxCount": 1,
+        "minCount": 1,
+        "weight": 1
+      },
+      {
+        "type": "coraline_systems:orb",
+        "maxCount": 1,
+        "minCount": 1,
+        "weight": 10
+      }
+    ],
+    "underground_water_creature": [],
+    "water_ambient": [
+      {
+        "type": "rediscovered:fish",
+        "maxCount": 4,
+        "minCount": 3,
+        "weight": 7
+      }
+    ],
+    "water_creature": [
+      {
+        "type": "minecraft:squid",
+        "maxCount": 4,
+        "minCount": 1,
+        "weight": 2
+      }
+    ]
+  }
+}

@@ -29,7 +29,7 @@
         "primary_stone_type": {
           "type": "minecraft:simple_state_provider",
           "state": {
-            "Name": "minecraft:prismarine"
+            "Name": "quark:shale"
           }
         },
         "secondary_stone_type": {
@@ -89,7 +89,7 @@
         "secondary_stone_type": {
           "type": "minecraft:simple_state_provider",
           "state": {
-            "Name": "minecraft:prismarine"
+            "Name": "quark:shale"
           }
         },
         "stone_pattern": {

@@ -61,7 +61,6 @@
       "minecraft:ore_lapis_buried",
       "minecraft:ore_copper",
       "gamma:ore_chimes",
-      "spelunkery:tangle_roots_ceiling",
       "minecraft:underwater_magma",
       "minecraft:disk_sand",
       "minecraft:disk_clay",
@@ -87,7 +86,8 @@
       "gamma:patch_other_mushrooms",
       "minecraft:patch_sugar_cane",
       "minecraft:patch_pumpkin",
-      "minecraft:patch_berry_common"
+      "minecraft:patch_berry_common",
+      "coraline_systems:mixed_forest_mushroom"
     ],
     [
       "minecraft:freeze_top_layer"

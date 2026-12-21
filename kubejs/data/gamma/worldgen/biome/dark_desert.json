@@ -19,7 +19,9 @@
     [
       "gamma:silver_nugget_ore_dark_desert"
     ],
-    [],
+    [
+      "coraline_systems:basalt_tower"
+    ],
     [],
     [],
     []

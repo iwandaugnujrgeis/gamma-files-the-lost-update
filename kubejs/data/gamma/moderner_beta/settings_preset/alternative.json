@@ -102,10 +102,10 @@
     "moderner_beta:provider": "moderner_beta:noise_3d",
     "moderner_beta:surface_properties": {
       "bedrockHoles": false,
-      "enableBeaches": true,
+      "enableBeaches": false,
       "erosion": true,
       "flipNoiseCoordinates": true,
-      "generateBeaches": true,
+      "generateBeaches": false,
       "generateBedrock": true,
       "generateLiquids": true,
       "generateSandstone": false,
@@ -115,12 +115,5 @@
       "surfaceNoiseScale": 0.0625
     },
     "moderner_beta:use_surface_rules": true
-  },
-  "description": {
-    "translate": "createWorld.customize.gamma.preset.desc.gamma.alternative"
-  },
-  "name": {
-    "color": "yellow",
-    "translate": "createWorld.customize.gamma.preset.name.gamma.alternative"
   }
 }
