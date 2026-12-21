@@ -101,12 +101,6 @@
         "maxCount": 6,
         "minCount": 3,
         "weight": 3
-      },
-      {
-        "type": "alexsmobs:mungus",
-        "maxCount": 3,
-        "minCount": 3,
-        "weight": 1
       }
     ],
     "misc": [],

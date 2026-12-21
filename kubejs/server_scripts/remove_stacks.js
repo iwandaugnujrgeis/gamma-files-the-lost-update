@@ -1177,9 +1177,6 @@ const removedCompletely = [
   'caverns_and_chasms:cassiterite_tin_ore',
   'caverns_and_chasms:cassiterite_wall',
   'caverns_and_chasms:cast_pottery_sherd',
-  'caverns_and_chasms:cavefish',
-  'caverns_and_chasms:cavefish_bucket',
-  'caverns_and_chasms:cavefish_spawn_egg',
   'caverns_and_chasms:caviar',
   'caverns_and_chasms:charcoal_block',
   'caverns_and_chasms:charcoal_placed',
@@ -2118,9 +2115,6 @@ const removedCompletely = [
   'minecraft:polished_diorite_slab',
   'minecraft:polished_diorite_stairs',
   'minecraft:prize_pottery_sherd',
-  'minecraft:pufferfish',
-  'minecraft:pufferfish_bucket',
-  'minecraft:pufferfish_spawn_egg',
   'minecraft:purple_banner',
   'minecraft:purple_concrete',
   'minecraft:purple_concrete_powder',
@@ -3685,10 +3679,30 @@ const removedCompletely = [
   'upgrade_aquatic:yellow_jelly_torch'
 ]
 
+const removedCompletelySet = new Set(removedCompletely)
+const $ForgeRegistries = Java.loadClass('net.minecraftforge.registries.ForgeRegistries')
+
 ServerEvents.recipes(event => {
-  removedCompletely.forEach(item => {
-    event.remove({ input: item })
-    event.remove({ output: item })
+  event.remove({ input: removedCompletely })
+
+  event.forEachRecipe({}, recipe => {
+    const outputs = recipe.outputValues()
+    for (let outputIndex = 0; outputIndex < outputs.length; outputIndex++) {
+      const outputValue = outputs[outputIndex].getValue()
+      if (outputValue == null) continue
+
+      const outputCount = outputValue.length === undefined ? 1 : outputValue.length
+      for (let itemIndex = 0; itemIndex < outputCount; itemIndex++) {
+        const output = outputValue.length === undefined ? outputValue : outputValue[itemIndex]
+        if (output == null || output.item == null) continue
+
+        const outputId = $ForgeRegistries.ITEMS.getKey(output.item.getItem()).toString()
+        if (removedCompletelySet.has(outputId)) {
+          recipe.remove()
+          return
+        }
+      }
+    }
   })
 })
 
@@ -3708,6 +3722,8 @@ const hiddenOnly = [
   // Bucketed Animals:
   'alexsmobs:devils_hole_pupfish_bucket',
   'alexsmobs:flying_fish_bucket',
+  'minecraft:pufferfish_bucket',
+  'caverns_and_chasms:cavefish_bucket',
   'alexsmobs:large_catfish_bucket',
   'alexsmobs:medium_catfish_bucket',
   'alexsmobs:mudskipper_bucket',
