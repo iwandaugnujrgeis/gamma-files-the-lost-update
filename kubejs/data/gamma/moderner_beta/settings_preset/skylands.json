@@ -7,20 +7,260 @@
       },
       "pipeline": [
         {
-          "type": "moderner_beta:random_biome",
-          "id": "biome_pool",
+          "type": "moderner_beta:weighted_pool",
+          "id": "land",
           "seed": 100,
-          "biomes": [
-            "rediscovered:skylands",
-            "rediscovered:wooded_skylands",
-            "rediscovered:cold_skylands",
-            "rediscovered:rainforest"
+          "targets": [
+            {
+              "weight": 194,
+              "data": {
+                "type": "biome",
+                "value": "rediscovered:forest"
+              }
+            },
+            {
+              "weight": 194,
+              "data": {
+                "type": "biome",
+                "value": "rediscovered:wooded_skylands"
+              }
+            },
+            {
+              "weight": 157,
+              "data": {
+                "type": "biome",
+                "value": "rediscovered:birch_forest"
+              }
+            },
+            {
+              "weight": 157,
+              "data": {
+                "type": "biome",
+                "value": "rediscovered:taiga"
+              }
+            },
+            {
+              "weight": 157,
+              "data": {
+                "type": "biome",
+                "value": "rediscovered:plains"
+              }
+            },
+            {
+              "weight": 137,
+              "data": {
+                "type": "biome",
+                "value": "rediscovered:swamp"
+              }
+            },
+            {
+              "weight": 123,
+              "data": {
+                "type": "biome",
+                "value": "rediscovered:dark_forest"
+              }
+            },
+            {
+              "weight": 112,
+              "data": {
+                "type": "biome",
+                "value": "rediscovered:jungle"
+              }
+            },
+            {
+              "weight": 112,
+              "data": {
+                "type": "biome",
+                "value": "rediscovered:old_woods"
+              }
+            },
+            {
+              "weight": 15,
+              "data": {
+                "type": "biome",
+                "value": "rediscovered:mushroom_fields"
+              }
+            }
+          ]
+        },
+        {
+          "type": "moderner_beta:predicate_overlay",
+          "parent": "land",
+          "id": "land",
+          "seed": 301,
+          "targets": [
+            {
+              "predicate": {
+                "condition": "moderner_beta:all_of",
+                "terms": [
+                  {
+                    "condition": "moderner_beta:single_match",
+                    "biome": "rediscovered:birch_forest"
+                  },
+                  {
+                    "condition": "moderner_beta:random_chance",
+                    "numerator": 1,
+                    "denominator": 3
+                  }
+                ]
+              },
+              "result": "rediscovered:old_growth_birch_forest",
+              "type": "biome"
+            }
+          ]
+        },
+        {
+          "type": "moderner_beta:predicate_overlay",
+          "parent": "land",
+          "id": "land",
+          "seed": 400,
+          "targets": [
+            {
+              "predicate": {
+                "condition": "moderner_beta:all_of",
+                "terms": [
+                  {
+                    "condition": "moderner_beta:single_match",
+                    "biome": "rediscovered:wooded_skylands"
+                  },
+                  {
+                    "condition": "moderner_beta:random_chance",
+                    "numerator": 1,
+                    "denominator": 3
+                  }
+                ]
+              },
+              "result": "rediscovered:cold_skylands",
+              "type": "biome"
+            }
+          ]
+        },
+        {
+          "type": "moderner_beta:predicate_overlay",
+          "parent": "land",
+          "id": "land",
+          "seed": 300,
+          "targets": [
+            {
+              "predicate": {
+                "condition": "moderner_beta:all_of",
+                "terms": [
+                  {
+                    "condition": "moderner_beta:single_match",
+                    "biome": "rediscovered:taiga"
+                  },
+                  {
+                    "condition": "moderner_beta:random_chance",
+                    "numerator": 1,
+                    "denominator": 3
+                  }
+                ]
+              },
+              "result": "rediscovered:snowy_taiga",
+              "type": "biome"
+            },
+            {
+              "predicate": {
+                "condition": "moderner_beta:all_of",
+                "terms": [
+                  {
+                    "condition": "moderner_beta:single_match",
+                    "biome": "rediscovered:forest"
+                  },
+                  {
+                    "condition": "moderner_beta:random_chance",
+                    "numerator": 1,
+                    "denominator": 6
+                  }
+                ]
+              },
+              "result": "rediscovered:flower_forest",
+              "type": "biome"
+            }
+          ]
+        },
+        {
+          "type": "moderner_beta:predicate_overlay",
+          "parent": "land",
+          "id": "land",
+          "seed": 302,
+          "targets": [
+            {
+              "predicate": {
+                "condition": "moderner_beta:all_of",
+                "terms": [
+                  {
+                    "condition": "moderner_beta:single_match",
+                    "biome": "rediscovered:forest"
+                  },
+                  {
+                    "condition": "moderner_beta:random_chance",
+                    "numerator": 1,
+                    "denominator": 3
+                  }
+                ]
+              },
+              "result": "rediscovered:snow_world",
+              "type": "biome"
+            }
+          ]
+        },
+        {
+          "type": "moderner_beta:predicate_overlay",
+          "parent": "land",
+          "id": "land",
+          "seed": 303,
+          "targets": [
+            {
+              "predicate": {
+                "condition": "moderner_beta:all_of",
+                "terms": [
+                  {
+                    "condition": "moderner_beta:single_match",
+                    "biome": "rediscovered:plains"
+                  },
+                  {
+                    "condition": "moderner_beta:random_chance",
+                    "numerator": 1,
+                    "denominator": 6
+                  }
+                ]
+              },
+              "result": "rediscovered:meadow",
+              "type": "biome"
+            }
+          ]
+        },
+        {
+          "type": "moderner_beta:predicate_overlay",
+          "parent": "land",
+          "id": "land",
+          "seed": 304,
+          "targets": [
+            {
+              "predicate": {
+                "condition": "moderner_beta:all_of",
+                "terms": [
+                  {
+                    "condition": "moderner_beta:single_match",
+                    "biome": "rediscovered:plains"
+                  },
+                  {
+                    "condition": "moderner_beta:random_chance",
+                    "numerator": 1,
+                    "denominator": 3
+                  }
+                ]
+              },
+              "result": "rediscovered:extreme_hills",
+              "type": "biome"
+            }
           ]
         },
         {
           "type": "moderner_beta:fuzzy_zoom",
           "id": "zoom_1",
-          "parent": "biome_pool",
+          "parent": "land",
           "seed": 2000
         },
         {
@@ -107,7 +347,7 @@
       }
     },
     "moderner_beta:noise_scale": {
-      "baseSize": 8.5,
+      "baseSize": 12.6,
       "coordinate": 1234.123,
       "densityUnderdamp": -1.0,
       "depthNoiseX": 100.0,
@@ -154,6 +394,6 @@
       "sandBeachScale": 0.03125,
       "surfaceNoiseScale": 0.0625
     },
-    "moderner_beta:use_surface_rules": false
+    "moderner_beta:use_surface_rules": true
   }
 }
