@@ -1,6 +1,6 @@
 {
   "type": "structure_gel:extended_jigsaw",
-  "biomes": "#minecraft:is_forest",
+  "biomes": "gamma:null",
   "capability": {
     "type": "rediscovered:brick_pyramid"
   },

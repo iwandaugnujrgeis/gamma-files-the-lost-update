@@ -6,6 +6,10 @@ const removedTypes = [
 ]
 
 const removedIds = [
+  'farmersdelight:barbecue_stick',
+  'farmersdelight:stuffed_potato',
+  'farmersdelight:hamburger',
+  'farmersdelight:shepherds_pie_block',
   'spelunkery:gold_nugget_from_smelting',
   'spelunkery:zinc_ore_smelting',
   'spelunkery:zinc_nugget_from_smelting',

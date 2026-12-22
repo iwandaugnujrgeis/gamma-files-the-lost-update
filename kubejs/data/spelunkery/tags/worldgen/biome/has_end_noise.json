@@ -4,8 +4,6 @@
     "minecraft:end_barrens",
     "minecraft:end_highlands",
     "minecraft:end_midlands",
-    "minecraft:small_end_islands",
-    "endercon:end_border",
-    "endercon:end_hallows"
+    "minecraft:small_end_islands"
   ]
 }

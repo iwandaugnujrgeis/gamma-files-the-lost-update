@@ -79,47 +79,12 @@ ServerEvents.tags('item', event => {
   event.add('gamma:music_discs', 'kubejs:music_disc_geklimper')
 })
 
-ServerEvents.tags('item', event => {
-  event.add('gamma:seal_reward_discs', 'minecraft:music_disc_cat')
-  event.add('gamma:seal_reward_discs', 'minecraft:music_disc_blocks')
-  event.add('gamma:seal_reward_discs', 'minecraft:music_disc_chirp')
-  event.add('gamma:seal_reward_discs', 'minecraft:music_disc_far')
-  event.add('gamma:seal_reward_discs', 'minecraft:music_disc_mall')
-  event.add('gamma:seal_reward_discs', 'minecraft:music_disc_mellohi')
-  event.add('gamma:seal_reward_discs', 'minecraft:music_disc_stal')
-  event.add('gamma:seal_reward_discs', 'minecraft:music_disc_strad')
-  event.add('gamma:seal_reward_discs', 'minecraft:music_disc_ward')
-  event.add('gamma:seal_reward_discs', 'minecraft:music_disc_wait')
-  event.add('gamma:seal_reward_discs', 'kubejs:music_disc_droopy1')
-  event.add('gamma:seal_reward_discs', 'kubejs:music_disc_droopy2')
-  event.add('gamma:seal_reward_discs', 'kubejs:music_disc_dog')
-  event.add('gamma:seal_reward_discs', 'kubejs:music_disc_eleven')
-  event.add('gamma:seal_reward_discs', 'kubejs:music_disc_acid')
-  event.add('gamma:seal_reward_discs', 'kubejs:music_disc_reveal')
-})
 
 ServerEvents.tags('item', event => {
   event.add('quark:backpack_blocked', 'supplementaries:sack')
   event.add('quark:backpack_blocked', 'rediscovered:quiver')
 })
 
-ServerEvents.tags('item', event => {
-  event.add('gamma:coral_blocks', 'upgrade_aquatic:acan_coral_block')
-  event.add('gamma:coral_blocks', 'minecraft:brain_coral_block')
-  event.add('gamma:coral_blocks', 'upgrade_aquatic:branch_coral_block')
-  event.add('gamma:coral_blocks', 'minecraft:bubble_coral_block')
-  event.add('gamma:coral_blocks', 'upgrade_aquatic:chrome_coral_block')
-  event.add('gamma:coral_blocks', 'upgrade_aquatic:finger_coral_block')
-  event.add('gamma:coral_blocks', 'minecraft:fire_coral_block')
-  event.add('gamma:coral_blocks', 'minecraft:horn_coral_block')
-  event.add('gamma:coral_blocks', 'upgrade_aquatic:moss_coral_block')
-  event.add('gamma:coral_blocks', 'upgrade_aquatic:petal_coral_block')
-  event.add('gamma:coral_blocks', 'upgrade_aquatic:pillow_coral_block')
-  event.add('gamma:coral_blocks', 'upgrade_aquatic:rock_coral_block')
-  event.add('gamma:coral_blocks', 'upgrade_aquatic:silk_coral_block')
-  event.add('gamma:coral_blocks', 'upgrade_aquatic:star_coral_block')
-  event.add('gamma:coral_blocks', 'minecraft:tube_coral_block')
-})
 
 ServerEvents.tags('item', event => {
   event.add('gamma:weird_food', 'minecraft:poisonous_potato')

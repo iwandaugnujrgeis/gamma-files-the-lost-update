@@ -24,7 +24,7 @@
     "ground_state": {
       "type": "minecraft:simple_state_provider",
       "state": {
-        "Name": "kubejs:rock_salt"
+        "Name": "spelunkery:rock_salt_block"
       }
     },
     "vegetation_feature": {
@@ -67,7 +67,7 @@
               "provider": {
                 "type": "minecraft:simple_state_provider",
                 "state": {
-                  "Name": "kubejs:rock_salt"
+                  "Name": "spelunkery:rock_salt_block"
                 }
               }
             },
@@ -79,7 +79,7 @@
                   {
                     "weight": 4,
                     "data": {
-                      "Name": "kubejs:rock_salt"
+                      "Name": "spelunkery:rock_salt_block"
                     }
                   }
                 ]

@@ -13,7 +13,7 @@
         "secondary_stone_type": {
           "type": "minecraft:simple_state_provider",
           "state": {
-            "Name": "kubejs:rock_salt"
+            "Name": "spelunkery:rock_salt_block"
           }
         },
         "stone_pattern": {
