@@ -23,9 +23,6 @@ ItemEvents.modification(event => {
 	stackTo1('supplementaries:altimeter')
 	stackTo1('minecraft:clock')
 
-	// Boss Stuff:
-	stackTo1('rediscovered:red_dragon_egg')
-
 	// Other:
 	stackTo8('minecraft:melon')
 	stackTo8('minecraft:pufferfish')

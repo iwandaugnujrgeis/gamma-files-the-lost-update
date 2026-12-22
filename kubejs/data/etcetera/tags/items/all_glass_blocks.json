@@ -1,6 +1,6 @@
 {
-  "values": [],
-  "remove": [
-    "#c:glass_blocks"
+  "replace": true,
+  "values": [
+    "etcetera:iridescent_glass"
   ]
 }

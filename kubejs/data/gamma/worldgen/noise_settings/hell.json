@@ -330,7 +330,7 @@
                               {
                                 "type": "minecraft:block",
                                 "result_state": {
-                                  "Name": "minecraft:podzol",
+                                  "Name": "minecraft:dirt",
                                   "Properties": {
                                     "snowy": "false"
                                   }

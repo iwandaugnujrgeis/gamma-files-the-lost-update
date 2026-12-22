@@ -94,7 +94,7 @@ craftingTable.addShapedMeta("copper_trapdoor", <item:caverns_and_chasms:copper_t
 craftingTable.remove(<item:caverns_and_chasms:copper_bulb>);
 craftingTable.addShapedMeta("copper_bulb", <item:caverns_and_chasms:copper_bulb>, [
   [<item:minecraft:air>, <item:minecraft:copper_ingot>, <item:minecraft:air>],
-  [<item:minecraft:copper_ingot>, <item:minecraft:glowstone_dust>, <item:minecraft:copper_ingot>],
+  [<item:minecraft:copper_ingot>, <item:coraline_systems:pixie_dust>, <item:minecraft:copper_ingot>],
   [<item:minecraft:air>, <item:minecraft:redstone>, <item:minecraft:air>]], "copper_bulbs", <constant:minecraft:recipe/category/crafting:building>);
 
   //Oxidized Bulbs:

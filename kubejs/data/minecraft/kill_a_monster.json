@@ -323,20 +323,6 @@
       },
       "trigger": "minecraft:player_killed_entity"
     },
-    "minecraft:wither_skeleton": {
-      "conditions": {
-        "entity": [
-          {
-            "condition": "minecraft:entity_properties",
-            "entity": "this",
-            "predicate": {
-              "type": "minecraft:wither_skeleton"
-            }
-          }
-        ]
-      },
-      "trigger": "minecraft:player_killed_entity"
-    },
     "minecraft:zombie": {
       "conditions": {
         "entity": [
@@ -399,7 +385,6 @@
       "minecraft:spider",
       "minecraft:vex",
       "minecraft:wither",
-      "minecraft:wither_skeleton",
       "minecraft:zombie",
       "rediscovered:zombie_pigman",
       "rediscovered:red_dragon",

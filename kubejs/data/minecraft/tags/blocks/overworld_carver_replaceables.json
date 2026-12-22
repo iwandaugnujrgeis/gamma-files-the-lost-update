@@ -14,7 +14,6 @@
     "minecraft:gravel",
     "minecraft:sandstone",
     "minecraft:red_sandstone",
-    "minecraft:calcite",
-    "minecraft:packed_ice"
+    "minecraft:calcite"
   ]
 }

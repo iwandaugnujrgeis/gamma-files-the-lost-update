@@ -2,7 +2,6 @@
   "replace": true,
   "values": [
     "minecraft:grass_block",
-    "minecraft:podzol",
     "minecraft:sand",
     "minecraft:red_sand",
     "minecraft:snow_block",

@@ -2,7 +2,6 @@
   "replace": true,
   "values": [
     "#minecraft:dirt",
-    "minecraft:podzol",
     "minecraft:mycelium"
   ]
 }

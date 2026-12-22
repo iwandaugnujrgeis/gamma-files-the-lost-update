@@ -11,7 +11,6 @@ import crafttweaker.api.recipe.MirrorAxis;
 // Recipes:
 
 craftingTable.remove(<item:minecraft:jack_o_lantern>);
-craftingTable.addShapelessMeta("jack_o_lantern", <item:minecraft:jack_o_lantern>, [<item:minecraft:carved_pumpkin>, <item:minecraft:glowstone_dust>], "", <constant:minecraft:recipe/category/crafting:building>);
 
 craftingTable.remove(<item:minecraft:bread>);
 furnace.remove(<item:minecraft:bread>);
@@ -566,7 +565,7 @@ craftingTable.addShapedMeta("maraca", <item:alexsmobs:maraca> * 3, [
     brewing.addRecipe(<item:minecraft:splash_potion>.withTag({Potion: "quark:resilience"}), <item:minecraft:gunpowder>, <item:minecraft:potion>.withTag({Potion: "quark:resilience"}));
     brewing.addRecipe(<item:minecraft:splash_potion>.withTag({Potion: "quark:long_resilience"}), <item:minecraft:redstone>, <item:minecraft:splash_potion>.withTag({Potion: "quark:resilience"}));
     brewing.addRecipe(<item:minecraft:splash_potion>.withTag({Potion: "quark:long_resilience"}), <item:minecraft:gunpowder>, <item:minecraft:potion>.withTag({Potion: "quark:long_resilience"}));
-    brewing.addRecipe(<item:minecraft:splash_potion>.withTag({Potion: "quark:strong_resilience"}), <item:minecraft:glowstone_dust>, <item:minecraft:splash_potion>.withTag({Potion: "quark:resilience"}));
+    brewing.addRecipe(<item:minecraft:splash_potion>.withTag({Potion: "quark:strong_resilience"}), <item:coraline_systems:pixie_dust>, <item:minecraft:splash_potion>.withTag({Potion: "quark:resilience"}));
     brewing.addRecipe(<item:minecraft:splash_potion>.withTag({Potion: "quark:strong_resilience"}), <item:minecraft:gunpowder>, <item:minecraft:potion>.withTag({Potion: "quark:strong_resilience"}));
 
   // Leaping:

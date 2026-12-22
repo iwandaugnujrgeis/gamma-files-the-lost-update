@@ -1,6 +1,6 @@
 {
-  "values": [],
-  "remove": [
-    "etcetera:snail_shell_tile_slab"
+  "replace": true,
+  "values": [
+    "etcetera:leveled_stone_slab"
   ]
 }

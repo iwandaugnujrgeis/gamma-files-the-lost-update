@@ -14,7 +14,7 @@ B:advanced_customization_mode = 'true';
 
 ##[loading]
 
-S:preload_resources = '[source:local]config/fancymenu/assets/blank.png%!source_end!%[source:local]config/fancymenu/assets/inventory_recipe_toggle.png%!source_end!%[source:local]config/fancymenu/assets/inventory_recipe_toggle_blank.png%!source_end!%[source:local]config/fancymenu/assets/workstation_recipe_toggle.png%!source_end!%[source:local]config/fancymenu/assets/workstation_recipe_toggle_blank.png%!source_end!%';
+S:preload_resources = '[source:local]config/fancymenu/assets/blank.png%!source_end!%';
 B:allow_game_intro_skip = 'true';
 S:game_intro_animation_name = '';
 B:game_intro_fade_out = 'true';
