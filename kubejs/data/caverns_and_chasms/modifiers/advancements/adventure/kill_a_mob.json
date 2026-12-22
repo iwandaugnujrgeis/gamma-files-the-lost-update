@@ -1,7 +1,5 @@
 {
-  "criteria": {
-    "never": {
-      "trigger": "minecraft:impossible"
-    }
-  }
+  "modifiers": [],
+  "priority": "normal",
+  "selector": "minecraft:adventure/kill_a_mob"
 }

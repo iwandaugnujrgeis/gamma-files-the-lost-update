@@ -1,7 +1,5 @@
 {
-  "criteria": {
-    "never": {
-      "trigger": "minecraft:impossible"
-    }
-  }
+  "modifiers": [],
+  "priority": "normal",
+  "selector": "minecraft:adventure/trim_with_any_armor_pattern"
 }
