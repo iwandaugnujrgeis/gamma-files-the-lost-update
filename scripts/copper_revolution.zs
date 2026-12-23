@@ -90,6 +90,7 @@ craftingTable.addShapedMeta("copper_trapdoor", <item:caverns_and_chasms:copper_t
     [<item:caverns_and_chasms:oxidized_copper_trapdoor>, 
     <item:minecraft:honeycomb>], "copper_trapdoors_waxed", <constant:minecraft:recipe/category/crafting:building>);
 
+/*
 //Copper Bulbs:
 craftingTable.remove(<item:caverns_and_chasms:copper_bulb>);
 craftingTable.addShapedMeta("copper_bulb", <item:caverns_and_chasms:copper_bulb>, [
@@ -133,6 +134,7 @@ craftingTable.addShapedMeta("copper_bulb", <item:caverns_and_chasms:copper_bulb>
   craftingTable.addShapelessMeta("waxed_oxidized_copper_bulb", <item:caverns_and_chasms:waxed_oxidized_copper_bulb>, 
     [<item:caverns_and_chasms:oxidized_copper_bulb>, 
     <item:minecraft:honeycomb>], "copper_bulbs_waxed", <constant:minecraft:recipe/category/crafting:building>);
+*/
 
 //Copper Grates:
 craftingTable.remove(<item:caverns_and_chasms:copper_grate>);

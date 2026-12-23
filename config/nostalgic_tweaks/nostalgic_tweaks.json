@@ -563,7 +563,7 @@
     "cartSafeRiderTurning": false,
     "disableBoatBusyHands": true,
     "oldBoatWaterLift": false,
-    "oldBoatDrops": true,
+    "oldBoatDrops": false,
     "selfBlockDrops": {
       "items": [
         "minecraft:iron_ore",

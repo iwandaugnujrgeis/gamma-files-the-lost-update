@@ -12,7 +12,7 @@ StartupEvents.registry('block', event => {
 
   event.create('lava_lamp')
     .textureAll('gamma:block/lava_lamp')
-    .soundType('lantern')
+    .soundType('metal')
     .hardness(2)
     .resistance(2)
     .lightLevel(1.0)

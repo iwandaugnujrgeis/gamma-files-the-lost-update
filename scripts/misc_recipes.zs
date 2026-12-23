@@ -12,6 +12,12 @@ import crafttweaker.api.recipe.MirrorAxis;
 
 craftingTable.remove(<item:minecraft:jack_o_lantern>);
 
+craftingTable.remove(<item:minecraft:redstone_lamp>);
+craftingTable.addShapedMeta("redstone_lamp", <item:minecraft:redstone_lamp> * 3, [
+  [<item:kubejs:silver_nugget>, <item:minecraft:redstone>, <item:kubejs:silver_nugget>],
+  [<item:minecraft:redstone>, <item:coraline_systems:pixie_dust>, <item:minecraft:redstone>],
+  [<item:kubejs:silver_nugget>, <item:minecraft:redstone>, <item:kubejs:silver_nugget>]], "", <constant:minecraft:recipe/category/crafting:redstone>);
+
 craftingTable.remove(<item:minecraft:bread>);
 furnace.remove(<item:minecraft:bread>);
 furnace.addRecipeMeta("bread_furnace", <item:minecraft:bread>, <item:kubejs:dough>, 0.35, 200, "", <constant:minecraft:recipe/category/cooking:food>);
@@ -157,12 +163,8 @@ craftingTable.addShapedMeta("leather", <item:minecraft:leather>, [
 craftingTable.remove(<item:minecraft:feather>);
 
 craftingTable.remove(<item:minecraft:deepslate_tiles>);
-craftingTable.addShapedMeta("deepslate_tiles", <item:minecraft:deepslate_tiles> * 4, [
-  [<item:minecraft:deepslate>, <item:minecraft:deepslate>], 
-  [<item:minecraft:deepslate>, <item:minecraft:deepslate>]], "", <constant:minecraft:recipe/category/crafting:building>);
 
 stoneCutter.remove(<item:minecraft:deepslate_tiles>);
-stoneCutter.addRecipe("stonecutter_deepslate_tiles", <item:minecraft:deepslate_tiles>, <item:minecraft:deepslate>);
 
 stoneCutter.remove(<item:minecraft:chiseled_stone_bricks>);
 stoneCutter.remove(<item:minecraft:chiseled_deepslate>);
@@ -244,9 +246,6 @@ stoneCutter.addRecipe("stonecutter_smooth_stone", <item:minecraft:smooth_stone>,
 stoneCutter.remove(<item:minecraft:chiseled_deepslate>);
 
 craftingTable.remove(<item:minecraft:chiseled_deepslate>);
-craftingTable.addShapedMeta("chiseled_deepslate", <item:minecraft:chiseled_deepslate>, [
-  [<item:minecraft:deepslate_tile_slab>],
-  [<item:minecraft:deepslate_tile_slab>]], "", <constant:minecraft:recipe/category/crafting:building>);
 
 furnace.addRecipeMeta("music_disc_to_dye", <item:minecraft:black_dye>, <tag:items:gamma:music_discs>, 0.35, 200, "", <constant:minecraft:recipe/category/cooking:misc>);
 furnace.addRecipeMeta("ambient_disc_to_dye", <item:minecraft:blue_dye>, <tag:items:gamma:ambient_discs>, 0.35, 200, "", <constant:minecraft:recipe/category/cooking:misc>);
@@ -282,10 +281,6 @@ craftingTable.addShapedMeta("hopper", <item:minecraft:hopper> * 3, [
   [<item:minecraft:air>, <item:minecraft:iron_ingot>, <item:minecraft:air>]], "", <constant:minecraft:recipe/category/crafting:redstone>);
 
 craftingTable.remove(<item:minecraft:ender_chest>);
-craftingTable.addShapedMeta("ender_chest", <item:minecraft:ender_chest>, [
-  [<item:minecraft:obsidian>, <item:minecraft:obsidian>, <item:minecraft:obsidian>],
-  [<item:minecraft:obsidian>, <item:minecraft:ender_pearl>, <item:minecraft:obsidian>],
-  [<item:minecraft:obsidian>, <item:minecraft:obsidian>, <item:minecraft:obsidian>]], "", <constant:minecraft:recipe/category/crafting:redstone>);
 
 craftingTable.addShapedMeta("sponge", <item:minecraft:sponge> * 3, [
   [<tag:items:gamma:coral_blocks>, <tag:items:gamma:coral_blocks>, <tag:items:gamma:coral_blocks>],
@@ -302,23 +297,6 @@ craftingTable.remove(<item:minecraft:andesite>);
 craftingTable.remove(<item:minecraft:diorite>);
 craftingTable.remove(<item:minecraft:tuff>);
 
-craftingTable.addShapedMeta("deepslate_slab", <item:minecraft:cobbled_deepslate_slab> * 6, [
-  [<item:minecraft:deepslate>, <item:minecraft:deepslate>, <item:minecraft:deepslate>]], "", <constant:minecraft:recipe/category/crafting:building>);
-
-craftingTable.addShapedMeta("deepslate_stairs", <item:minecraft:cobbled_deepslate_stairs> * 4, [
-  [<item:minecraft:deepslate>, <item:minecraft:air>, <item:minecraft:air>],
-  [<item:minecraft:deepslate>, <item:minecraft:deepslate>, <item:minecraft:air>],
-  [<item:minecraft:deepslate>, <item:minecraft:deepslate>, <item:minecraft:deepslate>]], "", <constant:minecraft:recipe/category/crafting:building>);
-
-craftingTable.addShapedMeta("deepslate_wall", <item:minecraft:cobbled_deepslate_wall> * 6, [
-  [<item:minecraft:deepslate>, <item:minecraft:deepslate>, <item:minecraft:deepslate>],
-  [<item:minecraft:deepslate>, <item:minecraft:deepslate>, <item:minecraft:deepslate>]], "", <constant:minecraft:recipe/category/crafting:building>);
-
-stoneCutter.addRecipe("deepslate_wall_stonecutter", <item:minecraft:cobbled_deepslate_wall>, <item:minecraft:deepslate>);
-stoneCutter.addRecipe("deepslate_slab_stonecutter", <item:minecraft:cobbled_deepslate_slab> * 2, <item:minecraft:deepslate>);
-stoneCutter.addRecipe("deepslate_stairs_stonecutter", <item:minecraft:cobbled_deepslate_stairs>, <item:minecraft:deepslate>);
-
-
 craftingTable.remove(<item:minecraft:bee_nest>);
 craftingTable.addShapedMeta("beehive", <item:minecraft:bee_nest>, [
   [<item:minecraft:stick>, <item:minecraft:wheat>, <item:minecraft:stick>],
@@ -334,17 +312,8 @@ craftingTable.addShapedMeta("chest", <item:minecraft:chest>, [
 stoneCutter.addRecipe("stonecutter_granite_tiles", <item:minecraft:polished_granite>, <item:minecraft:granite>);
 
 craftingTable.remove(<item:minecraft:prismarine_bricks>);
-craftingTable.addShapedMeta("prismarine_bricks", <item:minecraft:prismarine_bricks> * 4, [
-  [<item:minecraft:prismarine>, <item:minecraft:prismarine>],
-  [<item:minecraft:prismarine>, <item:minecraft:prismarine>]], "", <constant:minecraft:recipe/category/crafting:building>);
-
-stoneCutter.addRecipe("stonecutter_prismarine_bricks", <item:minecraft:prismarine_bricks>, <item:minecraft:prismarine>);
 
 craftingTable.remove(<item:minecraft:dark_prismarine>);
-craftingTable.addShapedMeta("dark_prismarine", <item:minecraft:dark_prismarine> * 8, [
-  [<item:minecraft:prismarine>, <item:minecraft:prismarine>, <item:minecraft:prismarine>],
-  [<item:minecraft:prismarine>, <item:minecraft:black_dye>, <item:minecraft:prismarine>],
-  [<item:minecraft:prismarine>, <item:minecraft:prismarine>, <item:minecraft:prismarine>]], "", <constant:minecraft:recipe/category/crafting:building>);
 
 craftingTable.remove(<item:minecraft:prismarine>);
 
@@ -433,10 +402,10 @@ craftingTable.addShapedMeta("copper_sword", <item:kubejs:copper_sword>, [
   [<item:minecraft:copper_ingot>],
   [<item:minecraft:stick>]], "", <constant:minecraft:recipe/category/crafting:equipment>);
 
-craftingTable.addShapedMeta("lava_lamp", <item:kubejs:lava_lamp>, [
-  [<item:minecraft:air>, <item:minecraft:iron_ingot>, <item:minecraft:air>],
+craftingTable.addShapedMeta("lava_lamp", <item:kubejs:lava_lamp> * 3, [
+  [<item:minecraft:iron_nugget>, <item:minecraft:iron_ingot>, <item:minecraft:iron_nugget>],
   [<item:minecraft:iron_ingot>, <item:minecraft:lava_bucket>, <item:minecraft:iron_ingot>],
-  [<item:minecraft:air>, <item:minecraft:iron_ingot>, <item:minecraft:air>]], "", <constant:minecraft:recipe/category/crafting:redstone>);
+  [<item:minecraft:iron_nugget>, <item:minecraft:iron_ingot>, <item:minecraft:iron_nugget>]], "", <constant:minecraft:recipe/category/crafting:redstone>);
 
 craftingTable.addShapedMeta("bismuth_pickaxe", <item:kubejs:bismuth_pickaxe>, [
   [<item:etcetera:bismuth_ingot>, <item:etcetera:bismuth_ingot>, <item:etcetera:bismuth_ingot>],

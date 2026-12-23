@@ -1,34 +1,27 @@
 {
   "parent": "minecraft:recipes/root",
   "criteria": {
-    "prismarine": {
+    "has_pixie_dust": {
       "conditions": {
         "items": [
           {
             "items": [
-              "minecraft:prismarine"
+              "coraline_systems:pixie_dust"
             ]
           }
         ]
       },
       "trigger": "minecraft:inventory_changed"
-    },
-    "has_the_recipe": {
-      "conditions": {
-        "recipe": "crafttweaker:prismarine_bricks"
-      },
-      "trigger": "minecraft:recipe_unlocked"
     }
   },
   "requirements": [
     [
-      "prismarine",
-      "has_the_recipe"
+      "has_pixie_dust"
     ]
   ],
   "rewards": {
     "recipes": [
-      "crafttweaker:prismarine_bricks"
+      "crafttweaker:redstone_lamp"
     ]
   },
   "sends_telemetry_event": false
